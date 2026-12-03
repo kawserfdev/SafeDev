@@ -1,0 +1,110 @@
+/* SafeDev Technologies Semantic Tokens (Phase 04–07)
+ * Brand authority: safedev-website-document.pdf (pages 3 & 12)
+ * Strict two-color palette (#1E1E1E brand black, #FEC418 golden yellow) + #FFFFFF reading ground.
+ * Zero gradients, zero legacy navy/teal accents.
+ */
+:root,
+[data-theme="dark"] {
+  --sd-brand-black: #1E1E1E;
+  --sd-brand-gold: #FEC418;
+  --sd-brand-white: #FFFFFF;
+
+  --sd-bg-canvas: #1E1E1E;
+  --sd-bg-surface: #1E1E1E;
+  --sd-bg-elevated: #262626;
+  --sd-bg-header-scrolled: #1E1E1E;
+  --sd-border-subtle: rgba(255, 255, 255, 0.2);
+  --sd-border-control: rgba(255, 255, 255, 0.45);
+  --sd-text-primary: #FFFFFF;
+  --sd-text-secondary: rgba(255, 255, 255, 0.82);
+  --sd-text-muted: rgba(255, 255, 255, 0.68);
+  --sd-action-primary-bg: #FEC418;
+  --sd-action-primary-hover: #FFFFFF;
+  --sd-action-primary-ink: #1E1E1E;
+  --sd-action-link: #FEC418;
+  --sd-focus-ring: #FEC418;
+  --sd-status-success-fg: #FFFFFF;
+  --sd-status-success-bg: #1E1E1E;
+  --sd-status-error-fg: #FEC418;
+  --sd-status-error-bg: #1E1E1E;
+  --sd-status-warning-fg: #FEC418;
+  --sd-status-warning-bg: #1E1E1E;
+}
+
+[data-theme="light"] {
+  --sd-bg-canvas: #FFFFFF;
+  --sd-bg-surface: #FFFFFF;
+  --sd-bg-elevated: #FFFFFF;
+  --sd-bg-header-scrolled: #FFFFFF;
+  --sd-border-subtle: rgba(30, 30, 30, 0.18);
+  --sd-border-control: rgba(30, 30, 30, 0.45);
+  --sd-text-primary: #1E1E1E;
+  --sd-text-secondary: rgba(30, 30, 30, 0.84);
+  --sd-text-muted: rgba(30, 30, 30, 0.68);
+  --sd-action-primary-bg: #FEC418;
+  --sd-action-primary-hover: #1E1E1E;
+  --sd-action-primary-ink: #1E1E1E;
+  --sd-action-link: #1E1E1E;
+  --sd-focus-ring: #1E1E1E;
+  --sd-status-success-fg: #1E1E1E;
+  --sd-status-success-bg: #FFFFFF;
+  --sd-status-error-fg: #1E1E1E;
+  --sd-status-error-bg: #FFFFFF;
+  --sd-status-warning-fg: #1E1E1E;
+  --sd-status-warning-bg: #FFFFFF;
+}
+
+:root {
+  --sd-font-display: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --sd-font-body: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --sd-font-mono: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --sd-text-h1: clamp(2rem, 1.35rem + 3.4vw, 4.5rem);
+  --sd-text-h2: clamp(1.625rem, 1.2rem + 2.2vw, 3.25rem);
+  --sd-text-h3: clamp(1.25rem, 1.1rem + 0.55vw, 1.625rem);
+  --sd-text-lead: clamp(1.0625rem, 1rem + 0.25vw, 1.25rem);
+  --sd-text-base: 1rem;
+  --sd-text-sm: 0.875rem;
+  --sd-text-mono: 0.75rem;
+  --sd-container-max: 1392px;
+  --sd-gutter: clamp(20px, 5vw, 80px);
+  --sd-header-h: 76px;
+  --sd-header-h-scrolled: 64px;
+  --sd-anchor-offset: calc(var(--sd-header-h) + 16px);
+  --sd-radius-sm: 0px;
+  --sd-radius-md: 0px;
+  --sd-radius-lg: 0px;
+  --sd-radius-pill: 0px;
+  --sd-touch-min: 44px;
+  --sd-dur-fast: 160ms;
+  --sd-dur-base: 240ms;
+  --sd-dur-nav: 240ms;
+  --sd-dur-header: 240ms;
+  --sd-dur-accent: 280ms;
+  --sd-ease-std: cubic-bezier(0.2, 0, 0, 1);
+}
+
+@media (max-width: 768px) {
+  :root {
+    --sd-header-h: 64px;
+    --sd-header-h-scrolled: 64px;
+    --sd-anchor-offset: calc(var(--sd-header-h) + 16px);
+  }
+}
+
+@media (max-width: 440px) {
+  :root {
+    --sd-header-h: 114px;
+    --sd-header-h-scrolled: 114px;
+    --sd-anchor-offset: calc(var(--sd-header-h) + 16px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --sd-dur-fast: 0ms;
+    --sd-dur-base: 0ms;
+    --sd-dur-nav: 0ms;
+    --sd-dur-header: 0ms;
+    --sd-dur-accent: 0ms;
+  }
+}

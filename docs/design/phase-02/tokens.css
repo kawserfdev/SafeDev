@@ -1,0 +1,89 @@
+/* SafeDev Phase 02 Semantic Tokens (Provisional — Pending Owner Design Lock) */
+:root,
+[data-theme="dark"] {
+  --sd-bg-canvas: #0A0F16;
+  --sd-bg-surface: #111822;
+  --sd-bg-elevated: #182230;
+  --sd-bg-header-scrolled: rgba(10, 15, 22, 0.92);
+  --sd-border-subtle: #243142;
+  --sd-border-control: #5B6E87;
+  --sd-text-primary: #F1F5F9;
+  --sd-text-secondary: #A9B7C9;
+  --sd-text-muted: #8B9CB3;
+  --sd-action-primary-bg: #2DD4BF;
+  --sd-action-primary-hover: #5EEAD4;
+  --sd-action-primary-ink: #041612;
+  --sd-action-link: #2DD4BF;
+  --sd-focus-ring: #38BDF8;
+  --sd-status-success-fg: #6EE7B7;
+  --sd-status-success-bg: #0B241D;
+  --sd-status-error-fg: #FCA5A5;
+  --sd-status-error-bg: #2B1216;
+  --sd-status-warning-fg: #FCD34D;
+  --sd-status-warning-bg: #261E0B;
+}
+
+[data-theme="light"] {
+  --sd-bg-canvas: #F8FAFC;
+  --sd-bg-surface: #FFFFFF;
+  --sd-bg-elevated: #EEF2F6;
+  --sd-bg-header-scrolled: rgba(248, 250, 252, 0.94);
+  --sd-border-subtle: #CBD5E1;
+  --sd-border-control: #64748B;
+  --sd-text-primary: #0F172A;
+  --sd-text-secondary: #334155;
+  --sd-text-muted: #52627A;
+  --sd-action-primary-bg: #0F766E;
+  --sd-action-primary-hover: #115E59;
+  --sd-action-primary-ink: #FFFFFF;
+  --sd-action-link: #0F766E;
+  --sd-focus-ring: #0369A1;
+  --sd-status-success-fg: #065F46;
+  --sd-status-success-bg: #ECFDF5;
+  --sd-status-error-fg: #991B1B;
+  --sd-status-error-bg: #FEF2F2;
+  --sd-status-warning-fg: #92400E;
+  --sd-status-warning-bg: #FFFBEB;
+}
+
+:root {
+  --sd-font-display: 'Space Grotesk', system-ui, -apple-system, sans-serif;
+  --sd-font-body: 'Inter', system-ui, -apple-system, sans-serif;
+  --sd-font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+  --sd-text-h1: clamp(2.125rem, 1.35rem + 3.2vw, 4.25rem);
+  --sd-text-h2: clamp(1.75rem, 1.25rem + 2.1vw, 3rem);
+  --sd-text-h3: clamp(1.25rem, 1.1rem + 0.6vw, 1.625rem);
+  --sd-text-lead: clamp(1.0625rem, 1rem + 0.25vw, 1.25rem);
+  --sd-text-base: 1rem;
+  --sd-text-sm: 0.875rem;
+  --sd-text-mono: 0.75rem;
+  --sd-container-max: 1280px;
+  --sd-gutter: 16px;
+  --sd-header-h: 80px;
+  --sd-header-h-scrolled: 64px;
+  --sd-radius-sm: 6px;
+  --sd-radius-md: 12px;
+  --sd-radius-lg: 16px;
+  --sd-radius-pill: 999px;
+  --sd-touch-min: 44px;
+  --sd-dur-fast: 160ms;
+  --sd-dur-base: 240ms;
+  --sd-dur-nav: 280ms;
+  --sd-dur-header: 300ms;
+  --sd-ease-std: cubic-bezier(0.2, 0, 0, 1);
+}
+
+@media (min-width: 768px) {
+  :root { --sd-gutter: 24px; }
+}
+@media (min-width: 1101px) {
+  :root { --sd-gutter: 40px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --sd-dur-fast: 0ms;
+    --sd-dur-base: 0ms;
+    --sd-dur-nav: 0ms;
+    --sd-dur-header: 0ms;
+  }
+}

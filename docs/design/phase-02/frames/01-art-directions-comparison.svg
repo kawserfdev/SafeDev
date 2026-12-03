@@ -1,0 +1,199 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1120" width="1600" height="1120" font-family="Inter, system-ui, sans-serif">
+  <rect width="1600" height="1120" fill="#06090E"/>
+  <text x="48" y="48" fill="#F1F5F9" font-size="22" font-weight="700">SAFEDEV PHASE 02 — ART DIRECTION COMPARISON (PROVISIONAL DEFAULT: DIRECTION A)</text>
+  <text x="48" y="72" fill="#94A3B8" font-size="13">Identical headline, conceptual architecture visual, and hierarchy across 1440×900 desktop &amp; 390×844 mobile frames. Wordmark &amp; diagrams are review-only.</text>
+
+  <!-- LEFT: DIRECTION A (DARK-FIRST) -->
+  <g transform="translate(48, 96)">
+    <text x="0" y="0" fill="#2DD4BF" font-size="14" font-weight="700">DIRECTION A — PRECISION SLATE (DARK-FIRST · PROVISIONAL DEFAULT)</text>
+    <!-- Desktop 1440x900 scaled to 720x450 -->
+    <rect x="0" y="14" width="720" height="450" rx="10" fill="#0A0F16" stroke="#243142" stroke-width="1.5"/>
+    <!-- Header -->
+    <rect x="0" y="14" width="720" height="44" rx="10" fill="#0A0F16"/>
+    <line x1="0" y1="58" x2="720" y2="58" stroke="#243142" stroke-width="1"/>
+    <text x="24" y="41" fill="#F1F5F9" font-size="15" font-weight="700">SafeDev</text>
+    <text x="92" y="40" fill="#8B9CB3" font-size="9" font-family="monospace">[REVIEW WORDMARK]</text>
+    <text x="390" y="41" fill="#A9B7C9" font-size="11">Services</text>
+    <text x="456" y="41" fill="#A9B7C9" font-size="11">About</text>
+    <text x="510" y="41" fill="#A9B7C9" font-size="11">Contact</text>
+    <rect x="580" y="24" width="116" height="24" rx="12" fill="#2DD4BF"/>
+    <text x="638" y="40" fill="#041612" font-size="11" font-weight="700" text-anchor="middle">Start a Project</text>
+
+    <!-- Hero Left Copy -->
+    <text x="24" y="96" fill="#2DD4BF" font-size="10" font-family="monospace">SOFTWARE ENGINEERING PARTNER · BANGLADESH &amp; GLOBAL</text>
+    <text x="24" y="132" fill="#F1F5F9" font-size="28" font-weight="700">Engineering software</text>
+    <text x="24" y="164" fill="#F1F5F9" font-size="28" font-weight="700">that scales cleanly</text>
+    <text x="24" y="196" fill="#F1F5F9" font-size="28" font-weight="700">with your business.</text>
+    <text x="24" y="226" fill="#A9B7C9" font-size="12">Clean architecture, security by design, and disciplined</text>
+    <text x="24" y="244" fill="#A9B7C9" font-size="12">delivery for startups and established businesses.</text>
+    <rect x="24" y="266" width="136" height="36" rx="18" fill="#2DD4BF"/>
+    <text x="92" y="288" fill="#041612" font-size="12" font-weight="700" text-anchor="middle">Start a Project</text>
+    <rect x="172" y="266" width="144" height="36" rx="18" fill="#111822" stroke="#5B6E87"/>
+    <text x="244" y="288" fill="#F1F5F9" font-size="12" text-anchor="middle">Explore Capabilities</text>
+
+    <!-- Hero Right Conceptual Architecture Visual -->
+    <rect x="386" y="76" width="310" height="246" rx="12" fill="#111822" stroke="#243142"/>
+    <text x="402" y="98" fill="#8B9CB3" font-size="9" font-family="monospace">CONCEPTUAL ARCHITECTURE DIAGRAM (REVIEW-ONLY)</text>
+    <rect x="404" y="114" width="124" height="48" rx="8" fill="#182230" stroke="#2DD4BF"/>
+    <text x="416" y="135" fill="#F1F5F9" font-size="10" font-weight="600">Web &amp; Mobile Edge</text>
+    <text x="416" y="150" fill="#A9B7C9" font-size="9">SSR · Accessible UI</text>
+    <rect x="554" y="114" width="124" height="48" rx="8" fill="#182230" stroke="#5B6E87"/>
+    <text x="566" y="135" fill="#F1F5F9" font-size="10" font-weight="600">API &amp; AI Pipelines</text>
+    <text x="566" y="150" fill="#A9B7C9" font-size="9">Typed Contracts</text>
+    <line x1="528" y1="138" x2="554" y2="138" stroke="#2DD4BF" stroke-width="1.5"/>
+    <rect x="404" y="188" width="274" height="54" rx="8" fill="#182230" stroke="#243142"/>
+    <text x="416" y="210" fill="#F1F5F9" font-size="10" font-weight="600">Cloud &amp; PostgreSQL Data Core</text>
+    <text x="416" y="227" fill="#A9B7C9" font-size="9">Least-Privilege Roles · Automated Tests · Documented Handover</text>
+    <line x1="466" y1="162" x2="466" y2="188" stroke="#38BDF8" stroke-width="1.5"/>
+    <line x1="616" y1="162" x2="616" y2="188" stroke="#38BDF8" stroke-width="1.5"/>
+    <text x="404" y="266" fill="#6EE7B7" font-size="9" font-family="monospace">● STILL FALLBACK READY · ZERO REFERENCE ASSETS</text>
+
+    <!-- Sample Surface / Body Block -->
+    <rect x="24" y="344" width="672" height="100" rx="10" fill="#111822" stroke="#243142"/>
+    <text x="40" y="368" fill="#2DD4BF" font-size="10" font-family="monospace">ENGINEERING STANDARDS (DEFAULT CREDIBILITY BLOCK)</text>
+    <text x="40" y="392" fill="#F1F5F9" font-size="15" font-weight="700">Security, type safety, and transparent handover built into every release.</text>
+    <text x="40" y="414" fill="#A9B7C9" font-size="11">Contrast verified: #F1F5F9/#0A0F16 (17.54:1) · #A9B7C9/#111822 (8.75:1) · CTA #041612/#2DD4BF (10.00:1)</text>
+    <text x="40" y="431" fill="#8B9CB3" font-size="10">Desktop 1440×900 (scaled 0.5×)</text>
+
+    <!-- Mobile 390x844 (scaled to 220x476) + Rationale card beside it -->
+    <g transform="translate(0, 484)">
+      <rect x="0" y="0" width="220" height="476" rx="14" fill="#0A0F16" stroke="#243142" stroke-width="1.5"/>
+      <rect x="0" y="0" width="220" height="40" rx="14" fill="#111822"/>
+      <text x="14" y="25" fill="#F1F5F9" font-size="13" font-weight="700">SafeDev</text>
+      <rect x="176" y="10" width="28" height="20" rx="4" fill="#182230" stroke="#5B6E87"/>
+      <line x1="182" y1="17" x2="198" y2="17" stroke="#F1F5F9" stroke-width="1.5"/>
+      <line x1="182" y1="23" x2="198" y2="23" stroke="#F1F5F9" stroke-width="1.5"/>
+      <text x="14" y="66" fill="#2DD4BF" font-size="8.5" font-family="monospace">ENGINEERING PARTNER</text>
+      <text x="14" y="92" fill="#F1F5F9" font-size="19" font-weight="700">Engineering</text>
+      <text x="14" y="114" fill="#F1F5F9" font-size="19" font-weight="700">software that</text>
+      <text x="14" y="136" fill="#F1F5F9" font-size="19" font-weight="700">scales cleanly.</text>
+      <text x="14" y="158" fill="#A9B7C9" font-size="10">Clean architecture &amp; secure</text>
+      <text x="14" y="172" fill="#A9B7C9" font-size="10">delivery for growing teams.</text>
+      <rect x="14" y="186" width="192" height="34" rx="17" fill="#2DD4BF"/>
+      <text x="110" y="207" fill="#041612" font-size="11" font-weight="700" text-anchor="middle">Start a Project</text>
+      <rect x="14" y="232" width="192" height="110" rx="8" fill="#111822" stroke="#243142"/>
+      <text x="24" y="250" fill="#8B9CB3" font-size="7.5" font-family="monospace">CONCEPTUAL CROP (4:3)</text>
+      <rect x="24" y="260" width="172" height="30" rx="6" fill="#182230" stroke="#2DD4BF"/>
+      <text x="32" y="279" fill="#F1F5F9" font-size="9">Web/Mobile → API → Cloud</text>
+      <rect x="24" y="298" width="172" height="32" rx="6" fill="#182230" stroke="#243142"/>
+      <text x="32" y="318" fill="#A9B7C9" font-size="9">Security &amp; Documented Handover</text>
+      <rect x="14" y="356" width="192" height="102" rx="8" fill="#111822" stroke="#243142"/>
+      <text x="24" y="376" fill="#F1F5F9" font-size="11" font-weight="700">6 Core Capabilities</text>
+      <text x="24" y="395" fill="#A9B7C9" font-size="9.5">• Custom Software</text>
+      <text x="24" y="411" fill="#A9B7C9" font-size="9.5">• Web &amp; Mobile Apps</text>
+      <text x="24" y="427" fill="#A9B7C9" font-size="9.5">• SaaS · AI · Cloud · APIs</text>
+      <text x="24" y="447" fill="#8B9CB3" font-size="8.5">Mobile 390×844</text>
+
+      <!-- Rationale box -->
+      <rect x="240" y="0" width="480" height="476" rx="10" fill="#111822" stroke="#243142"/>
+      <text x="260" y="32" fill="#2DD4BF" font-size="12" font-weight="700">WHY DIRECTION A IS PROVISIONAL DEFAULT</text>
+      <text x="260" y="60" fill="#F1F5F9" font-size="12" font-weight="600">1. High Engineering Credibility &amp; Media Leverage</text>
+      <text x="260" y="79" fill="#A9B7C9" font-size="11">Deep navy-slate grounds technical architecture diagrams and</text>
+      <text x="260" y="95" fill="#A9B7C9" font-size="11">product UI previews without requiring studio photography.</text>
+      <text x="260" y="126" fill="#F1F5F9" font-size="12" font-weight="600">2. Distinct from Paradigma Reference</text>
+      <text x="260" y="145" fill="#A9B7C9" font-size="11">Replaces Paradigma carbon/crimson (#0b0d0f / #c8241c) with</text>
+      <text x="260" y="161" fill="#A9B7C9" font-size="11">cool slate (#0A0F16) + signal teal (#2DD4BF) + Space Grotesk.</text>
+      <text x="260" y="192" fill="#F1F5F9" font-size="12" font-weight="600">3. Verified WCAG 2.2 AA Headroom</text>
+      <text x="260" y="211" fill="#A9B7C9" font-size="11">Primary text 17.54:1 · CTA 10.00:1 · Focus ring 8.97:1.</text>
+      <text x="260" y="242" fill="#F1F5F9" font-size="12" font-weight="600">4. Mobile Clarity &amp; Low Glare</text>
+      <text x="260" y="261" fill="#A9B7C9" font-size="11">Clear CTA separation above the fold at 390×844; diagrams</text>
+      <text x="260" y="277" fill="#A9B7C9" font-size="11">crop cleanly below the CTA without muddy shadows.</text>
+      <text x="260" y="314" fill="#FCD34D" font-size="11" font-weight="600">Owner Choice Still Needed:</text>
+      <text x="260" y="334" fill="#A9B7C9" font-size="11">Confirm dark-first (A) vs. light-editorial (B) polarity and</text>
+      <text x="260" y="350" fill="#A9B7C9" font-size="11">supply official SafeDev brand mark for Phase 02 lock.</text>
+    </g>
+  </g>
+
+  <!-- RIGHT: DIRECTION B (LIGHT-EDITORIAL) -->
+  <g transform="translate(832, 96)">
+    <text x="0" y="0" fill="#94A3B8" font-size="14" font-weight="700">DIRECTION B — ARCHITECTURAL PAPER (LIGHT-EDITORIAL · ALTERNATIVE)</text>
+    <rect x="0" y="14" width="720" height="450" rx="10" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+    <rect x="0" y="14" width="720" height="44" rx="10" fill="#FFFFFF"/>
+    <line x1="0" y1="58" x2="720" y2="58" stroke="#CBD5E1" stroke-width="1"/>
+    <text x="24" y="41" fill="#0F172A" font-size="15" font-weight="700">SafeDev</text>
+    <text x="92" y="40" fill="#52627A" font-size="9" font-family="monospace">[REVIEW WORDMARK]</text>
+    <text x="390" y="41" fill="#334155" font-size="11">Services</text>
+    <text x="456" y="41" fill="#334155" font-size="11">About</text>
+    <text x="510" y="41" fill="#334155" font-size="11">Contact</text>
+    <rect x="580" y="24" width="116" height="24" rx="12" fill="#0F766E"/>
+    <text x="638" y="40" fill="#FFFFFF" font-size="11" font-weight="700" text-anchor="middle">Start a Project</text>
+
+    <text x="24" y="96" fill="#0F766E" font-size="10" font-family="monospace">SOFTWARE ENGINEERING PARTNER · BANGLADESH &amp; GLOBAL</text>
+    <text x="24" y="132" fill="#0F172A" font-size="28" font-weight="700">Engineering software</text>
+    <text x="24" y="164" fill="#0F172A" font-size="28" font-weight="700">that scales cleanly</text>
+    <text x="24" y="196" fill="#0F172A" font-size="28" font-weight="700">with your business.</text>
+    <text x="24" y="226" fill="#334155" font-size="12">Clean architecture, security by design, and disciplined</text>
+    <text x="24" y="244" fill="#334155" font-size="12">delivery for startups and established businesses.</text>
+    <rect x="24" y="266" width="136" height="36" rx="18" fill="#0F766E"/>
+    <text x="92" y="288" fill="#FFFFFF" font-size="12" font-weight="700" text-anchor="middle">Start a Project</text>
+    <rect x="172" y="266" width="144" height="36" rx="18" fill="#FFFFFF" stroke="#64748B"/>
+    <text x="244" y="288" fill="#0F172A" font-size="12" text-anchor="middle">Explore Capabilities</text>
+
+    <rect x="386" y="76" width="310" height="246" rx="12" fill="#FFFFFF" stroke="#CBD5E1"/>
+    <text x="402" y="98" fill="#52627A" font-size="9" font-family="monospace">CONCEPTUAL ARCHITECTURE DIAGRAM (REVIEW-ONLY)</text>
+    <rect x="404" y="114" width="124" height="48" rx="8" fill="#EEF2F6" stroke="#0F766E"/>
+    <text x="416" y="135" fill="#0F172A" font-size="10" font-weight="600">Web &amp; Mobile Edge</text>
+    <text x="416" y="150" fill="#475569" font-size="9">SSR · Accessible UI</text>
+    <rect x="554" y="114" width="124" height="48" rx="8" fill="#EEF2F6" stroke="#64748B"/>
+    <text x="566" y="135" fill="#0F172A" font-size="10" font-weight="600">API &amp; AI Pipelines</text>
+    <text x="566" y="150" fill="#475569" font-size="9">Typed Contracts</text>
+    <line x1="528" y1="138" x2="554" y2="138" stroke="#0F766E" stroke-width="1.5"/>
+    <rect x="404" y="188" width="274" height="54" rx="8" fill="#EEF2F6" stroke="#CBD5E1"/>
+    <text x="416" y="210" fill="#0F172A" font-size="10" font-weight="600">Cloud &amp; PostgreSQL Data Core</text>
+    <text x="416" y="227" fill="#475569" font-size="9">Least-Privilege Roles · Automated Tests · Documented Handover</text>
+    <line x1="466" y1="162" x2="466" y2="188" stroke="#0369A1" stroke-width="1.5"/>
+    <line x1="616" y1="162" x2="616" y2="188" stroke="#0369A1" stroke-width="1.5"/>
+    <text x="404" y="266" fill="#065F46" font-size="9" font-family="monospace">● STILL FALLBACK READY · ZERO REFERENCE ASSETS</text>
+
+    <rect x="24" y="344" width="672" height="100" rx="10" fill="#FFFFFF" stroke="#CBD5E1"/>
+    <text x="40" y="368" fill="#0F766E" font-size="10" font-family="monospace">ENGINEERING STANDARDS (DEFAULT CREDIBILITY BLOCK)</text>
+    <text x="40" y="392" fill="#0F172A" font-size="15" font-weight="700">Security, type safety, and transparent handover built into every release.</text>
+    <text x="40" y="414" fill="#475569" font-size="11">Contrast verified: #0F172A/#F8FAFC (17.06:1) · #475569/#FFFFFF (7.58:1) · CTA #FFFFFF/#0F766E (5.47:1)</text>
+    <text x="40" y="431" fill="#52627A" font-size="10">Desktop 1440×900 (scaled 0.5×)</text>
+
+    <g transform="translate(0, 484)">
+      <rect x="0" y="0" width="220" height="476" rx="14" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+      <rect x="0" y="0" width="220" height="40" rx="14" fill="#FFFFFF"/>
+      <text x="14" y="25" fill="#0F172A" font-size="13" font-weight="700">SafeDev</text>
+      <rect x="176" y="10" width="28" height="20" rx="4" fill="#EEF2F6" stroke="#64748B"/>
+      <line x1="182" y1="17" x2="198" y2="17" stroke="#0F172A" stroke-width="1.5"/>
+      <line x1="182" y1="23" x2="198" y2="23" stroke="#0F172A" stroke-width="1.5"/>
+      <text x="14" y="66" fill="#0F766E" font-size="8.5" font-family="monospace">ENGINEERING PARTNER</text>
+      <text x="14" y="92" fill="#0F172A" font-size="19" font-weight="700">Engineering</text>
+      <text x="14" y="114" fill="#0F172A" font-size="19" font-weight="700">software that</text>
+      <text x="14" y="136" fill="#0F172A" font-size="19" font-weight="700">scales cleanly.</text>
+      <text x="14" y="158" fill="#334155" font-size="10">Clean architecture &amp; secure</text>
+      <text x="14" y="172" fill="#334155" font-size="10">delivery for growing teams.</text>
+      <rect x="14" y="186" width="192" height="34" rx="17" fill="#0F766E"/>
+      <text x="110" y="207" fill="#FFFFFF" font-size="11" font-weight="700" text-anchor="middle">Start a Project</text>
+      <rect x="14" y="232" width="192" height="110" rx="8" fill="#FFFFFF" stroke="#CBD5E1"/>
+      <text x="24" y="250" fill="#52627A" font-size="7.5" font-family="monospace">CONCEPTUAL CROP (4:3)</text>
+      <rect x="24" y="260" width="172" height="30" rx="6" fill="#EEF2F6" stroke="#0F766E"/>
+      <text x="32" y="279" fill="#0F172A" font-size="9">Web/Mobile → API → Cloud</text>
+      <rect x="24" y="298" width="172" height="32" rx="6" fill="#EEF2F6" stroke="#CBD5E1"/>
+      <text x="32" y="318" fill="#475569" font-size="9">Security &amp; Documented Handover</text>
+      <rect x="14" y="356" width="192" height="102" rx="8" fill="#FFFFFF" stroke="#CBD5E1"/>
+      <text x="24" y="376" fill="#0F172A" font-size="11" font-weight="700">6 Core Capabilities</text>
+      <text x="24" y="395" fill="#475569" font-size="9.5">• Custom Software</text>
+      <text x="24" y="411" fill="#475569" font-size="9.5">• Web &amp; Mobile Apps</text>
+      <text x="24" y="427" fill="#475569" font-size="9.5">• SaaS · AI · Cloud · APIs</text>
+      <text x="24" y="447" fill="#52627A" font-size="8.5">Mobile 390×844</text>
+
+      <rect x="240" y="0" width="480" height="476" rx="10" fill="#111822" stroke="#243142"/>
+      <text x="260" y="32" fill="#94A3B8" font-size="12" font-weight="700">DIRECTION B TRADE-OFFS (LIGHT-EDITORIAL)</text>
+      <text x="260" y="60" fill="#F1F5F9" font-size="12" font-weight="600">Strengths</text>
+      <text x="260" y="79" fill="#A9B7C9" font-size="11">• Strong daylight legibility for long-form editorial, privacy,</text>
+      <text x="260" y="95" fill="#A9B7C9" font-size="11">  and enterprise procurement reviewers.</text>
+      <text x="260" y="114" fill="#A9B7C9" font-size="11">• Clean contrast (17.06:1 text; 5.47:1 CTA) and effortless</text>
+      <text x="260" y="130" fill="#A9B7C9" font-size="11">  integration of future light-background client screenshots.</text>
+      <text x="260" y="164" fill="#F1F5F9" font-size="12" font-weight="600">Considerations</text>
+      <text x="260" y="183" fill="#A9B7C9" font-size="11">• Needs crisper bespoke photography or high-craft vector</text>
+      <text x="260" y="199" fill="#A9B7C9" font-size="11">  diagrams so white surfaces do not feel generic.</text>
+      <text x="260" y="218" fill="#A9B7C9" font-size="11">• Slightly lower contrast headroom on teal accent links</text>
+      <text x="260" y="234" fill="#A9B7C9" font-size="11">  (5.23:1 vs. 10.32:1 in Direction A), though fully AA-valid.</text>
+      <text x="260" y="274" fill="#2DD4BF" font-size="11" font-weight="600">Zero Lock-In Token Architecture:</text>
+      <text x="260" y="294" fill="#A9B7C9" font-size="11">Both directions share identical semantic CSS variables in</text>
+      <text x="260" y="310" fill="#A9B7C9" font-size="11">tokens.css; switching polarity is a 1-attribute change.</text>
+    </g>
+  </g>
+</svg>

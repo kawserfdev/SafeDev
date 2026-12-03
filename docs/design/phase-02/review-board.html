@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>SafeDev — Phase 02 Visual System &amp; Frame Review Board</title>
+  <link rel="stylesheet" href="./tokens.css" />
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: var(--sd-font-body);
+      background: var(--sd-bg-canvas);
+      color: var(--sd-text-primary);
+      line-height: 1.6;
+    }
+    .wrap { max-width: var(--sd-container-max); margin: 0 auto; padding: 0 var(--sd-gutter); }
+    header {
+      position: sticky; top: 0; z-index: 20;
+      height: var(--sd-header-h);
+      display: flex; align-items: center;
+      background: var(--sd-bg-header-scrolled);
+      border-bottom: 1px solid var(--sd-border-subtle);
+      backdrop-filter: blur(8px);
+    }
+    header .wrap { display: flex; align-items: center; justify-content: space-between; width: 100%; gap: 16px; }
+    .brand { font-family: var(--sd-font-display); font-weight: 700; font-size: 1.25rem; text-decoration: none; color: var(--sd-text-primary); }
+    .tag { font-family: var(--sd-font-mono); font-size: 0.75rem; color: var(--sd-text-muted); margin-left: 8px; }
+    nav { display: flex; gap: 20px; align-items: center; }
+    nav a { color: var(--sd-text-secondary); text-decoration: none; font-size: 0.95rem; }
+    nav a:hover, nav a:focus-visible { color: var(--sd-action-link); }
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center;
+      min-height: var(--sd-touch-min); padding: 0 20px; border-radius: var(--sd-radius-pill);
+      font-weight: 700; font-size: 0.9rem; cursor: pointer; border: 1px solid transparent;
+      transition: background var(--sd-dur-fast) var(--sd-ease-std);
+    }
+    .btn-primary { background: var(--sd-action-primary-bg); color: var(--sd-action-primary-ink); }
+    .btn-primary:hover { background: var(--sd-action-primary-hover); }
+    .btn-secondary { background: var(--sd-bg-surface); color: var(--sd-text-primary); border-color: var(--sd-border-control); }
+    :focus-visible { outline: 2px solid var(--sd-focus-ring); outline-offset: 2px; }
+    section { padding: 48px 0; border-bottom: 1px solid var(--sd-border-subtle); }
+    h1 { font-family: var(--sd-font-display); font-size: var(--sd-text-h1); line-height: 1.08; letter-spacing: -0.03em; margin: 12px 0 16px; max-width: 22ch; }
+    h2 { font-family: var(--sd-font-display); font-size: var(--sd-text-h2); line-height: 1.15; margin: 0 0 16px; }
+    .lead { font-size: var(--sd-text-lead); color: var(--sd-text-secondary); max-width: 65ch; }
+    .grid { display: grid; gap: 24px; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); }
+    .card { background: var(--sd-bg-surface); border: 1px solid var(--sd-border-subtle); border-radius: var(--sd-radius-md); padding: 20px; }
+    .mono { font-family: var(--sd-font-mono); font-size: var(--sd-text-mono); color: var(--sd-action-link); }
+    .frame-img { width: 100%; height: auto; border-radius: var(--sd-radius-md); border: 1px solid var(--sd-border-subtle); display: block; margin-top: 12px; }
+    .controls { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 20px; }
+    @media (max-width: 1100px) { .desktop-nav { display: none; } }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <div><a class="brand" href="#">SafeDev</a><span class="tag">[PHASE 02 REVIEW BOARD]</span></div>
+      <nav class="desktop-nav" aria-label="Review sections">
+        <a href="#directions">Art Directions</a>
+        <a href="#home">Home Hierarchy</a>
+        <a href="#templates">Templates</a>
+        <a href="#states">States &amp; 320px</a>
+      </nav>
+      <div style="display:flex; gap:10px; align-items:center;">
+        <button class="btn btn-secondary" id="themeToggle" type="button">Switch to Light-Editorial</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section>
+      <div class="mono">SAFEDEV PHASE 02 · LOCAL SYNTHETIC FIXTURES · ZERO SUPABASE ACCESS</div>
+      <h1>Engineering software that scales cleanly with your business.</h1>
+      <p class="lead">Interactive review board for SafeDev's Phase 02 visual system. Toggle between Direction A (Precision Slate, Dark-First provisional default) and Direction B (Architectural Paper, Light-Editorial) using the button above, and inspect the exported SVG frames below.</p>
+      <div class="controls">
+        <a class="btn btn-primary" href="#states">Inspect 6 Inquiry States</a>
+        <a class="btn btn-secondary" href="./tokens.json">tokens.json</a>
+        <a class="btn btn-secondary" href="./tokens.css">tokens.css</a>
+        <a class="btn btn-secondary" href="./fixtures.json">fixtures.json</a>
+      </div>
+    </section>
+
+    <section id="directions">
+      <div class="mono">BOARD 01</div>
+      <h2>Art Direction Comparison (1440×900 &amp; 390×844)</h2>
+      <img class="frame-img" src="./frames/01-art-directions-comparison.svg" alt="Comparison of Dark-First Precision Slate and Light-Editorial Architectural Paper at 1440x900 and 390x844" />
+    </section>
+
+    <section id="home">
+      <div class="mono">BOARD 02 &amp; 03</div>
+      <h2>Full-Page Home Hierarchy (1440px) &amp; Tablet Frames (768×1024)</h2>
+      <img class="frame-img" src="./frames/02-home-full-hierarchy-1440.svg" alt="Full-page SafeDev Home hierarchy at 1440px with conditional Work and Insights slots" />
+      <img class="frame-img" src="./frames/03-tablet-768x1024-frames.svg" alt="SafeDev 768x1024 tablet frames for shell, hero, service grid, and inquiry" />
+    </section>
+
+    <section id="templates">
+      <div class="mono">BOARD 04</div>
+      <h2>Core Interior Templates &amp; Service Detail Stress Test</h2>
+      <img class="frame-img" src="./frames/04-core-templates-desktop-mobile.svg" alt="Desktop and mobile frames for Services Hub, Service Detail with stress test, About, Contact, Privacy, and 404" />
+    </section>
+
+    <section id="states">
+      <div class="mono">BOARD 05</div>
+      <h2>Interactive States, 6-State Inquiry Flow &amp; 320px Reflow</h2>
+      <img class="frame-img" src="./frames/05-states-inquiry-and-reflow-320.svg" alt="Mobile navigation, header scroll, FAQ details, 6 inquiry states, empty and degraded states, and 320px reflow" />
+    </section>
+  </main>
+
+  <script>
+    const btn = document.getElementById('themeToggle');
+    btn.addEventListener('click', () => {
+      const html = document.documentElement;
+      const next = html.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+      html.setAttribute('data-theme', next);
+      btn.textContent = next === 'dark' ? 'Switch to Light-Editorial' : 'Switch to Dark-First';
+    });
+  </script>
+</body>
+</html>

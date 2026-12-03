@@ -1,0 +1,196 @@
+{
+  "phase": "Phase 1: Foundation",
+  "source": "PARADIGMA_WEBSITE_DEEP_RESEARCH/11-implementation/ROUTE_TO_COMPONENT_MAPPING.json",
+  "brand": "SafeDev",
+  "routes": [
+    {
+      "template": "TEMPLATE-001",
+      "reference_family": "Home",
+      "safedev_route": "/",
+      "rendering": "SSR_WITH_CLIENT_ISLANDS",
+      "scope_decision": "IN_SCOPE_MVP",
+      "decision_status": "PROPOSED",
+      "proposed_modules": [
+        "SiteShell",
+        "HeroShowcase",
+        "ProjectHighlights",
+        "ServicePreview",
+        "Conversion"
+      ],
+      "deferred_modules": ["QuoteBuilder", "FounderProof"],
+      "content_owner": "SafeDev Product & Engineering",
+      "notes": "QuoteBuilder and FounderProof deferred until pricing config and verified founder/case proof are owner-approved (GAP-004, GAP-010)."
+    },
+    {
+      "template": "TEMPLATE-002",
+      "reference_family": "Directory",
+      "safedev_route": "/services",
+      "rendering": "SSR",
+      "scope_decision": "IN_SCOPE_MVP",
+      "decision_status": "PROPOSED",
+      "proposed_modules": ["SiteShell", "PageHeading", "ContentSections", "Conversion"],
+      "content_owner": "SafeDev Engineering"
+    },
+    {
+      "template": "TEMPLATE-003",
+      "reference_family": "Portfolio index",
+      "safedev_route": "/work",
+      "rendering": "SSR",
+      "scope_decision": "IN_SCOPE_CONDITIONAL_ON_PROOF",
+      "decision_status": "PROPOSED",
+      "proposed_modules": ["SiteShell", "PageHeading", "ContentSections", "Conversion"],
+      "content_owner": "SafeDev Delivery",
+      "notes": "Requires owner-cleared case studies; never invent customer proof (GAP-010)."
+    },
+    {
+      "template": "TEMPLATE-004",
+      "reference_family": "Case detail",
+      "safedev_route": "/work/[slug]",
+      "rendering": "SSR",
+      "scope_decision": "IN_SCOPE_CONDITIONAL_ON_PROOF",
+      "decision_status": "PROPOSED",
+      "proposed_modules": ["SiteShell", "CaseStory", "ProjectMedia", "DisclosureList", "RelatedCases"],
+      "content_owner": "SafeDev Delivery"
+    },
+    {
+      "template": "TEMPLATE-005",
+      "reference_family": "Service detail",
+      "safedev_route": "/services/[slug]",
+      "rendering": "SSR",
+      "scope_decision": "IN_SCOPE_MVP",
+      "decision_status": "PROPOSED",
+      "proposed_modules": ["SiteShell", "PageHeading", "ContentSections", "Conversion"],
+      "content_owner": "SafeDev Engineering"
+    },
+    {
+      "template": "TEMPLATE-006",
+      "reference_family": "Industry detail",
+      "safedev_route": "/industries/[slug]",
+      "rendering": "DEFERRED_PHASE_3_PLUS",
+      "decision_status": "PROPOSED",
+      "proposed_modules": ["SiteShell", "PageHeading", "ContentSections", "Conversion"],
+      "content_owner": "SafeDev Product",
+      "notes": "Requires verified domain content per FRONTEND_RECONSTRUCTION_ARCHITECTURE.md."
+    },
+    {
+      "template": "TEMPLATE-007",
+      "reference_family": "AI service detail",
+      "safedev_route": "/services/ai-automation",
+      "rendering": "SSR",
+      "scope_decision": "IN_SCOPE_MVP",
+      "decision_status": "PROPOSED",
+      "proposed_modules": ["SiteShell", "PageHeading", "ContentSections", "Conversion"],
+      "content_owner": "SafeDev AI & Automation"
+    },
+    {
+      "template": "TEMPLATE-008",
+      "reference_family": "City detail",
+      "safedev_route": null,
+      "rendering": "OUT_OF_SCOPE",
+      "decision_status": "PROPOSED",
+      "proposed_modules": [],
+      "content_owner": "N/A",
+      "notes": "Excluded to avoid implying physical offices or local presence in target markets (brand brief constraint)."
+    },
+    {
+      "template": "TEMPLATE-009",
+      "reference_family": "Pricing",
+      "safedev_route": "/pricing",
+      "rendering": "SSR_WITH_CLIENT_ISLANDS",
+      "scope_decision": "DEFERRED_PENDING_PRICING_CONFIG",
+      "decision_status": "PROPOSED",
+      "proposed_modules": ["SiteShell", "ServicePriceList", "QuoteBuilder", "Conversion"],
+      "content_owner": "SafeDev Commercial Owner"
+    },
+    {
+      "template": "TEMPLATE-010",
+      "reference_family": "Booking handoff",
+      "safedev_route": "/book",
+      "rendering": "SSR",
+      "scope_decision": "DEFERRED_PENDING_BOOKING_URL",
+      "decision_status": "PROPOSED",
+      "proposed_modules": ["SiteShell", "ConsultationInfo", "ExternalBookingLink"],
+      "content_owner": "SafeDev Operations"
+    },
+    {
+      "template": "TEMPLATE-011",
+      "reference_family": "Template catalog gateway",
+      "safedev_route": null,
+      "rendering": "OUT_OF_SCOPE",
+      "decision_status": "PROPOSED",
+      "proposed_modules": [],
+      "content_owner": "N/A",
+      "notes": "Not part of SafeDev's custom consultancy & engineering brief."
+    },
+    {
+      "template": "TEMPLATE-012",
+      "reference_family": "Blog index",
+      "safedev_route": "/insights",
+      "rendering": "SSR",
+      "scope_decision": "IN_SCOPE_MVP",
+      "decision_status": "PROPOSED",
+      "proposed_modules": ["SiteShell", "PageHeading", "ContentSections", "Conversion"],
+      "content_owner": "SafeDev Engineering"
+    },
+    {
+      "template": "TEMPLATE-013",
+      "reference_family": "Blog article",
+      "safedev_route": "/insights/[slug]",
+      "rendering": "SSR",
+      "scope_decision": "IN_SCOPE_MVP",
+      "decision_status": "PROPOSED",
+      "proposed_modules": ["SiteShell", "ArticleBody", "DisclosureList", "RelatedReading"],
+      "content_owner": "SafeDev Engineering"
+    },
+    {
+      "template": "TEMPLATE-014",
+      "reference_family": "Founder",
+      "safedev_route": "/about",
+      "rendering": "SSR",
+      "scope_decision": "IN_SCOPE_MVP",
+      "decision_status": "PROPOSED",
+      "proposed_modules": ["SiteShell", "PageHeading", "ContentSections", "Conversion"],
+      "content_owner": "SafeDev Leadership"
+    },
+    {
+      "template": "TEMPLATE-015",
+      "reference_family": "Contact",
+      "safedev_route": "/contact",
+      "rendering": "SSR_WITH_CLIENT_ISLANDS",
+      "scope_decision": "IN_SCOPE_MVP",
+      "decision_status": "PROPOSED",
+      "proposed_modules": ["SiteShell", "PageHeading", "ContentSections", "Conversion"],
+      "content_owner": "SafeDev Operations",
+      "notes": "Requires owner-confirmed contact email and lead endpoint before launch (GAP-005)."
+    },
+    {
+      "template": "TEMPLATE-016",
+      "reference_family": "Promotion",
+      "safedev_route": null,
+      "rendering": "DEFERRED",
+      "decision_status": "PROPOSED",
+      "proposed_modules": [],
+      "content_owner": "SafeDev Commercial Owner"
+    },
+    {
+      "template": "TEMPLATE-017",
+      "reference_family": "Legal",
+      "safedev_route": "/privacy",
+      "rendering": "SSR",
+      "scope_decision": "IN_SCOPE_MVP_PENDING_LEGAL_COPY",
+      "decision_status": "PROPOSED",
+      "proposed_modules": ["SiteShell", "PageHeading", "ContentSections"],
+      "content_owner": "SafeDev Legal / Owner"
+    },
+    {
+      "template": "TEMPLATE-018",
+      "reference_family": "Not found",
+      "safedev_route": "/not-found",
+      "rendering": "SSR",
+      "scope_decision": "IN_SCOPE_MVP",
+      "decision_status": "PROPOSED",
+      "proposed_modules": ["SiteShell", "RecoveryLinks"],
+      "content_owner": "SafeDev Engineering"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "$schema": "./docs/foundation/brand-config.schema.note.json",
+  "brandName": "SafeDev",
+  "status": "PROPOSED_BASELINE_PENDING_OWNER_CONFIRMATION",
+  "locales": ["en"],
+  "defaultLocale": "en",
+  "market": "Bangladesh (domestic); USA, UK, Canada, Australia, UAE (target international markets)",
+  "markets": {
+    "domestic": ["BD"],
+    "internationalTargets": ["US", "GB", "CA", "AU", "AE"],
+    "claimConstraint": "Describe markets served without implying physical offices, local customers, certifications, or contractual commitments."
+  },
+  "positioning": {
+    "summary": "Software engineering partner helping startups and established businesses simplify technological complexity and scale.",
+    "vision": "Accelerate business growth and become a reliable, modern, high-quality partner in Bangladesh and abroad.",
+    "mission": "Build and scale secure, maintainable digital products that solve real operational challenges through clean architecture, disciplined delivery and direct technical collaboration.",
+    "capabilities": [
+      "Custom Software Development",
+      "Web & Mobile Applications",
+      "SaaS Products",
+      "AI & Workflow Automation",
+      "Cloud Architecture",
+      "API Integration"
+    ],
+    "values": [
+      "Technical excellence through clean code, modular architecture, type safety and automated testing",
+      "Security throughout design and delivery",
+      "Transparent communication and documented handover",
+      "Sustainable technology choices"
+    ]
+  },
+  "contact": {
+    "_status": "UNKNOWN_AWAITING_OWNER_CONFIRMATION",
+    "email": null,
+    "bookingUrl": null
+  },
+  "assets": [
+    {
+      "id": "safedev-brand-mark",
+      "source": "UNASSIGNED_OWNER_ASSET",
+      "rights": "PENDING_OWNER_APPROVAL",
+      "alt": "SafeDev brand mark"
+    }
+  ],
+  "estimateCurrency": "USD",
+  "enableQuote": false,
+  "enableQuiz": false,
+  "_unresolvedFlags": {
+    "estimateCurrency": "PROPOSED (USD for international B2B; BDT/multi-currency requires owner decision)",
+    "enableQuote": "DEFERRED_PENDING_PRICING_CONFIG (GAP-004, GAP-010)",
+    "enableQuiz": "DEFERRED_PENDING_QUALIFICATION_STRATEGY (GAP-004, CONTENT_REPLACEMENT_MATRIX.csv)"
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "meta": {
+    "source": "LOCAL_SYNTHETIC_DESIGN_FIXTURE",
+    "supabase_access": "NONE_PER_OWNER_ACCOUNT_BOUNDARY",
+    "note": "Illustrative design-review fixtures only. Contact, privacy, and service detail copy require owner approval before public launch."
+  },
+  "brand": {
+    "wordmark_review_only": "SafeDev",
+    "headline": "Engineering software that scales cleanly with your business.",
+    "subheadline": "SafeDev partners with startups and established businesses in Bangladesh and international target markets (USA, UK, Canada, Australia, UAE) to design, build, and scale secure, maintainable digital products.",
+    "primary_cta": "Start a Project",
+    "secondary_cta": "Explore Capabilities"
+  },
+  "services": [
+    {
+      "slug": "custom-software-development",
+      "title": "Custom Software Development",
+      "summary": "Modular operational systems engineered around real business workflows, type safety, and documented handover."
+    },
+    {
+      "slug": "web-mobile-applications",
+      "title": "Web & Mobile Applications",
+      "summary": "Responsive web platforms and cross-platform mobile apps built for reliability, accessibility, and sustained velocity."
+    },
+    {
+      "slug": "saas-products",
+      "title": "SaaS Products",
+      "summary": "Multi-tenant SaaS architectures designed from v1 through growth with clear security boundaries and automated testing."
+    },
+    {
+      "slug": "ai-workflow-automation",
+      "title": "AI & Workflow Automation",
+      "summary": "Practical AI pipelines and deterministic workflow integrations that reduce manual operational bottlenecks safely."
+    },
+    {
+      "slug": "cloud-architecture",
+      "title": "Cloud Architecture",
+      "summary": "Resilient cloud infrastructure, CI/CD discipline, and observability tuned for predictable scaling and cost control."
+    },
+    {
+      "slug": "api-integration",
+      "title": "API Integration",
+      "summary": "Clean, versioned APIs and third-party system integrations with strict contract validation and failure recovery."
+    }
+  ],
+  "representative_service_detail": {
+    "slug": "ai-workflow-automation",
+    "title": "AI & Workflow Automation",
+    "audience": "Operations leaders, CTOs, and product teams eliminating repetitive manual processing without sacrificing auditability.",
+    "deliverables": [
+      "Workflow bottleneck & data-boundary assessment",
+      "Human-in-the-loop AI pipeline with deterministic fallbacks",
+      "Structured API connectors, observability, and handover runbooks"
+    ],
+    "faqs": [
+      {
+        "q": "How do you keep AI workflows reliable in production?",
+        "a": "We pair structured schema validation, deterministic fallback paths, and explicit logging so every automated step remains inspectable."
+      },
+      {
+        "q": "Can automation integrate with our existing ERP or CRM?",
+        "a": "Yes. Integrations are built as isolated, versioned adapters with clear retry and idempotency boundaries."
+      }
+    ]
+  },
+  "stress_test_service_detail": {
+    "slug": "enterprise-multi-region-ai-workflow-orchestration-and-legacy-modernization",
+    "title": "Enterprise Multi-Region AI Workflow Orchestration, Compliance Guardrails & Legacy System Modernization",
+    "optional_media": null,
+    "long_copy_paragraphs": 4,
+    "purpose": "Verifies heading wrap (max 22ch/no overflow at 320px), vertical rhythm under long body copy, and graceful collapse when optional media is absent."
+  },
+  "inquiry_states": {
+    "prefill_example": {
+      "service_slug": "ai-workflow-automation",
+      "source_route": "/services/ai-workflow-automation"
+    },
+    "short_message": "We need to automate invoice triage and sync approved entries with our accounting API.",
+    "long_message": "Our operations team currently processes 1,400+ weekly vendor documents across three regional teams. We want an architecture review and phased build of a human-in-the-loop extraction pipeline with strict role boundaries, audit trails, and clean handover documentation for our internal developers.",
+    "states": [
+      "idle",
+      "validation",
+      "submitting",
+      "accepted",
+      "failed",
+      "retry"
+    ],
+    "review_only_contact_note": "Illustrative review copy \u2014 replace with owner-confirmed official email, privacy notice, and response window before public launch."
+  }
+}

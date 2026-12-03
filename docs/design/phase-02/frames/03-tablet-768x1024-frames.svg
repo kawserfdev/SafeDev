@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1080" width="1600" height="1080" font-family="Inter, system-ui, sans-serif">
+  <rect width="1600" height="1080" fill="#06090E"/>
+  <text x="40" y="42" fill="#F1F5F9" font-size="20" font-weight="700">SAFEDEV PHASE 02 — TABLET 768×1024 FRAMES (SHELL, HERO, 2-COL SERVICE GRID &amp; INQUIRY)</text>
+  <text x="40" y="64" fill="#94A3B8" font-size="12">Below 1100px collapse boundary: inline nav switches to compact header CTA + accessible drawer trigger (EVD-007 / EVD-028).</text>
+
+  <!-- Tablet Frame 1: Shell + Hero + 2-Col Service Grid -->
+  <g transform="translate(40, 86)">
+    <rect x="0" y="0" width="736" height="960" rx="16" fill="#0A0F16" stroke="#243142" stroke-width="1.5"/>
+    <rect x="0" y="0" width="736" height="68" rx="16" fill="#111822"/>
+    <text x="24" y="41" fill="#F1F5F9" font-size="18" font-weight="700">SafeDev</text>
+    <text x="116" y="40" fill="#8B9CB3" font-size="10" font-family="monospace">768×1024 · NAV COLLAPSED (≤1100PX)</text>
+    <rect x="520" y="16" width="132" height="36" rx="18" fill="#2DD4BF"/>
+    <text x="586" y="39" fill="#041612" font-size="12" font-weight="700" text-anchor="middle">Start a Project</text>
+    <rect x="668" y="12" width="44" height="44" rx="8" fill="#182230" stroke="#5B6E87"/>
+    <line x1="680" y1="28" x2="700" y2="28" stroke="#F1F5F9" stroke-width="2"/>
+    <line x1="680" y1="36" x2="700" y2="36" stroke="#F1F5F9" stroke-width="2"/>
+
+    <!-- Hero -->
+    <text x="24" y="112" fill="#2DD4BF" font-size="11" font-family="monospace">HERO · 8-COL TABLET GRID · 24PX GUTTER</text>
+    <text x="24" y="156" fill="#F1F5F9" font-size="34" font-weight="700">Engineering software that</text>
+    <text x="24" y="196" fill="#F1F5F9" font-size="34" font-weight="700">scales cleanly with your business.</text>
+    <text x="24" y="230" fill="#A9B7C9" font-size="14">Clean architecture, security by design, and transparent handover.</text>
+    <rect x="24" y="252" width="164" height="44" rx="22" fill="#2DD4BF"/>
+    <text x="106" y="279" fill="#041612" font-size="14" font-weight="700" text-anchor="middle">Start a Project</text>
+    <rect x="202" y="252" width="180" height="44" rx="22" fill="#111822" stroke="#5B6E87"/>
+    <text x="292" y="279" fill="#F1F5F9" font-size="14" text-anchor="middle">Explore Capabilities</text>
+
+    <!-- Conceptual Visual -->
+    <rect x="24" y="320" width="688" height="190" rx="12" fill="#111822" stroke="#243142"/>
+    <text x="44" y="348" fill="#8B9CB3" font-size="10" font-family="monospace">CONCEPTUAL ARCHITECTURE VISUAL (TABLET 16:9 CROP · STILL FALLBACK)</text>
+    <rect x="44" y="368" width="204" height="114" rx="8" fill="#182230" stroke="#2DD4BF"/>
+    <text x="60" y="402" fill="#F1F5F9" font-size="13" font-weight="600">Web &amp; Mobile</text>
+    <text x="60" y="424" fill="#A9B7C9" font-size="11">Accessible SSR</text>
+    <rect x="266" y="368" width="204" height="114" rx="8" fill="#182230" stroke="#5B6E87"/>
+    <text x="282" y="402" fill="#F1F5F9" font-size="13" font-weight="600">AI &amp; APIs</text>
+    <text x="282" y="424" fill="#A9B7C9" font-size="11">Typed Contracts</text>
+    <rect x="488" y="368" width="204" height="114" rx="8" fill="#182230" stroke="#243142"/>
+    <text x="504" y="402" fill="#F1F5F9" font-size="13" font-weight="600">Cloud &amp; Data</text>
+    <text x="504" y="424" fill="#A9B7C9" font-size="11">Secure Core</text>
+
+    <!-- 2-Col Service Grid -->
+    <text x="24" y="550" fill="#2DD4BF" font-size="11" font-family="monospace">SERVICE GRID — 2 COLUMNS AT 768PX (24PX GAP)</text>
+    <rect x="24" y="568" width="332" height="106" rx="10" fill="#111822" stroke="#243142"/>
+    <text x="40" y="598" fill="#F1F5F9" font-size="14" font-weight="700">Custom Software Development</text>
+    <text x="40" y="622" fill="#A9B7C9" font-size="12">Modular operational systems.</text>
+    <text x="40" y="652" fill="#2DD4BF" font-size="11">Explore →</text>
+
+    <rect x="380" y="568" width="332" height="106" rx="10" fill="#111822" stroke="#243142"/>
+    <text x="396" y="598" fill="#F1F5F9" font-size="14" font-weight="700">Web &amp; Mobile Applications</text>
+    <text x="396" y="622" fill="#A9B7C9" font-size="12">Responsive web &amp; mobile apps.</text>
+    <text x="396" y="652" fill="#2DD4BF" font-size="11">Explore →</text>
+
+    <rect x="24" y="692" width="332" height="106" rx="10" fill="#111822" stroke="#243142"/>
+    <text x="40" y="722" fill="#F1F5F9" font-size="14" font-weight="700">SaaS Products</text>
+    <text x="40" y="746" fill="#A9B7C9" font-size="12">Multi-tenant architecture.</text>
+    <text x="40" y="776" fill="#2DD4BF" font-size="11">Explore →</text>
+
+    <rect x="380" y="692" width="332" height="106" rx="10" fill="#111822" stroke="#2DD4BF"/>
+    <text x="396" y="722" fill="#F1F5F9" font-size="14" font-weight="700">AI &amp; Workflow Automation</text>
+    <text x="396" y="746" fill="#A9B7C9" font-size="12">Deterministic AI pipelines.</text>
+    <text x="396" y="776" fill="#2DD4BF" font-size="11">Explore →</text>
+
+    <rect x="24" y="816" width="332" height="106" rx="10" fill="#111822" stroke="#243142"/>
+    <text x="40" y="846" fill="#F1F5F9" font-size="14" font-weight="700">Cloud Architecture</text>
+    <text x="40" y="870" fill="#A9B7C9" font-size="12">Resilient infra &amp; CI/CD.</text>
+    <text x="40" y="900" fill="#2DD4BF" font-size="11">Explore →</text>
+
+    <rect x="380" y="816" width="332" height="106" rx="10" fill="#111822" stroke="#243142"/>
+    <text x="396" y="846" fill="#F1F5F9" font-size="14" font-weight="700">API Integration</text>
+    <text x="396" y="870" fill="#A9B7C9" font-size="12">Versioned system connectors.</text>
+    <text x="396" y="900" fill="#2DD4BF" font-size="11">Explore →</text>
+  </g>
+
+  <!-- Tablet Frame 2: /contact Inquiry Page at 768x1024 -->
+  <g transform="translate(820, 86)">
+    <rect x="0" y="0" width="736" height="960" rx="16" fill="#0A0F16" stroke="#243142" stroke-width="1.5"/>
+    <rect x="0" y="0" width="736" height="68" rx="16" fill="#111822"/>
+    <text x="24" y="41" fill="#F1F5F9" font-size="18" font-weight="700">SafeDev</text>
+    <text x="116" y="40" fill="#8B9CB3" font-size="10" font-family="monospace">768×1024 · /contact INQUIRY DESTINATION</text>
+    <rect x="668" y="12" width="44" height="44" rx="8" fill="#182230" stroke="#5B6E87"/>
+    <line x1="680" y1="28" x2="700" y2="28" stroke="#F1F5F9" stroke-width="2"/>
+    <line x1="680" y1="36" x2="700" y2="36" stroke="#F1F5F9" stroke-width="2"/>
+
+    <text x="24" y="118" fill="#2DD4BF" font-size="11" font-family="monospace">START A PROJECT · STABLE /contact ROUTE</text>
+    <text x="24" y="156" fill="#F1F5F9" font-size="30" font-weight="700">Tell us about your project.</text>
+    <text x="24" y="186" fill="#A9B7C9" font-size="14">Single-column form stacked cleanly above direct channel details at 768px.</text>
+
+    <rect x="24" y="212" width="688" height="532" rx="12" fill="#111822" stroke="#243142"/>
+    <text x="48" y="246" fill="#A9B7C9" font-size="12" font-weight="600">Full Name *</text>
+    <rect x="48" y="256" width="308" height="44" rx="8" fill="#182230" stroke="#5B6E87"/>
+    <text x="62" y="283" fill="#8B9CB3" font-size="13">Nadia Rahman</text>
+
+    <text x="380" y="246" fill="#A9B7C9" font-size="12" font-weight="600">Work Email *</text>
+    <rect x="380" y="256" width="308" height="44" rx="8" fill="#182230" stroke="#5B6E87"/>
+    <text x="394" y="283" fill="#8B9CB3" font-size="13">nadia@example-company.com</text>
+
+    <text x="48" y="330" fill="#A9B7C9" font-size="12" font-weight="600">Capability Focus (Prefilled)</text>
+    <rect x="48" y="340" width="640" height="44" rx="8" fill="#182230" stroke="#2DD4BF"/>
+    <text x="62" y="367" fill="#F1F5F9" font-size="13">AI &amp; Workflow Automation (service_slug: ai-workflow-automation)</text>
+
+    <text x="48" y="414" fill="#A9B7C9" font-size="12" font-weight="600">Project Summary *</text>
+    <rect x="48" y="424" width="640" height="120" rx="8" fill="#182230" stroke="#5B6E87"/>
+    <text x="62" y="452" fill="#A9B7C9" font-size="13">We need to automate invoice triage and integrate with our accounting API...</text>
+
+    <rect x="48" y="566" width="20" height="20" rx="4" fill="#182230" stroke="#5B6E87"/>
+    <text x="80" y="581" fill="#A9B7C9" font-size="12">[REVIEW COPY] I agree to the SafeDev Privacy Policy (/privacy) for inquiry handling.</text>
+
+    <rect x="48" y="616" width="220" height="48" rx="24" fill="#2DD4BF"/>
+    <text x="158" y="645" fill="#041612" font-size="14" font-weight="700" text-anchor="middle">Submit Project Inquiry</text>
+    <text x="288" y="645" fill="#8B9CB3" font-size="11">Accepted ONLY after durable server persistence.</text>
+
+    <rect x="24" y="766" width="688" height="156" rx="12" fill="#111822" stroke="#243142"/>
+    <text x="48" y="798" fill="#F1F5F9" font-size="15" font-weight="700">Direct Channels &amp; Follow-Up (Illustrative — Pending Owner Approval)</text>
+    <text x="48" y="826" fill="#A9B7C9" font-size="13">Official Email: [PENDING OWNER CONFIRMATION]</text>
+    <text x="48" y="852" fill="#A9B7C9" font-size="13">Markets Served: Bangladesh (domestic) · USA, UK, Canada, Australia, UAE (target)</text>
+    <text x="48" y="878" fill="#8B9CB3" font-size="12">Booking URL (/book): DEFERRED until owner provides an authorized scheduling link.</text>
+  </g>
+</svg>

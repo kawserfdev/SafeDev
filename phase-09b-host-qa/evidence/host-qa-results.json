@@ -1,0 +1,394 @@
+{
+  "executedAt": "2026-12-03T11:59:13.391Z",
+  "browser": "chromium 159.0.8154.6",
+  "playwrightVersion": "1.65.2",
+  "nodeVersion": "v22.23.1",
+  "baseUrl": "http://localhost:3103",
+  "manifestStatus": {
+    "ok": true,
+    "manifestSha256": "da34b84aa429679d07395334a18994b0a8aebe7b7bdd41229cfe1f732a8ffc4d",
+    "matchesExpectedPhase09A": true,
+    "verifiedFiles": 47,
+    "stderr": ""
+  },
+  "drawer": {
+    "normal": {
+      "mode": "normal",
+      "checks": [
+        {
+          "name": "[normal] Open via keyboard, accessible name & initial focus",
+          "pass": true,
+          "detail": {
+            "role": "dialog",
+            "ariaModal": "true",
+            "accessibleName": "SafeDev Technologies",
+            "activeClass": "sd-drawer-close",
+            "bodyOverflow": "hidden"
+          }
+        },
+        {
+          "name": "[normal] Shift+Tab wraps inside drawer",
+          "pass": true,
+          "detail": {
+            "insideDrawer": true,
+            "text": "Start a Conversation"
+          }
+        },
+        {
+          "name": "[normal] Tab wraps back to first focusable inside drawer",
+          "pass": true,
+          "detail": {
+            "insideDrawer": true,
+            "activeClass": "sd-drawer-close"
+          }
+        },
+        {
+          "name": "[normal] Escape restores focus to visible trigger & releases scroll lock",
+          "pass": false,
+          "detail": {
+            "focusedTrigger": true,
+            "triggerVisible": true,
+            "bodyOverflow": "",
+            "scrolledY": 0
+          }
+        },
+        {
+          "name": "[normal] Drawer link navigates to /services & releases scroll lock",
+          "pass": false,
+          "detail": {
+            "pathname": "/services",
+            "drawerPresent": false,
+            "bodyOverflow": "",
+            "scrolledY": 0
+          }
+        },
+        {
+          "name": "[normal] Active route marked aria-current=\"page\" in drawer",
+          "pass": true,
+          "detail": {
+            "ariaCurrent": "page"
+          }
+        },
+        {
+          "name": "[normal] Resize across 1100/1101px does not focus hidden trigger & restores scrolling",
+          "pass": true,
+          "detail": {
+            "drawerPresent": false,
+            "focusedHiddenTrigger": false,
+            "bodyOverflow": "",
+            "scrolledY": 2
+          }
+        }
+      ],
+      "passed": false
+    },
+    "reducedMotion": {
+      "mode": "reduced-motion",
+      "checks": [
+        {
+          "name": "[reduced-motion] Open via keyboard, accessible name & initial focus",
+          "pass": true,
+          "detail": {
+            "role": "dialog",
+            "ariaModal": "true",
+            "accessibleName": "SafeDev Technologies",
+            "activeClass": "sd-drawer-close",
+            "bodyOverflow": "hidden"
+          }
+        },
+        {
+          "name": "[reduced-motion] Shift+Tab wraps inside drawer",
+          "pass": true,
+          "detail": {
+            "insideDrawer": true,
+            "text": "Start a Conversation"
+          }
+        },
+        {
+          "name": "[reduced-motion] Tab wraps back to first focusable inside drawer",
+          "pass": true,
+          "detail": {
+            "insideDrawer": true,
+            "activeClass": "sd-drawer-close"
+          }
+        },
+        {
+          "name": "[reduced-motion] Escape restores focus to visible trigger & releases scroll lock",
+          "pass": true,
+          "detail": {
+            "focusedTrigger": true,
+            "triggerVisible": true,
+            "bodyOverflow": "",
+            "scrolledY": 200
+          }
+        },
+        {
+          "name": "[reduced-motion] Drawer link navigates to /services & releases scroll lock",
+          "pass": true,
+          "detail": {
+            "pathname": "/services",
+            "drawerPresent": false,
+            "bodyOverflow": "",
+            "scrolledY": 180
+          }
+        },
+        {
+          "name": "[reduced-motion] Active route marked aria-current=\"page\" in drawer",
+          "pass": true,
+          "detail": {
+            "ariaCurrent": "page"
+          }
+        },
+        {
+          "name": "[reduced-motion] Resize across 1100/1101px does not focus hidden trigger & restores scrolling",
+          "pass": true,
+          "detail": {
+            "drawerPresent": false,
+            "focusedHiddenTrigger": false,
+            "bodyOverflow": "",
+            "scrolledY": 160
+          }
+        }
+      ],
+      "passed": true
+    },
+    "allPassed": false
+  },
+  "obs01": {
+    "totalMeasurements": 120,
+    "classificationCounts": {
+      "acceptable": 12,
+      "excessive gap": 108
+    }
+  },
+  "visualBaselines": {
+    "totalScreenshots": 22,
+    "captures": [
+      {
+        "label": "candidate-baseline",
+        "browser": "chromium 159.0.8154.6",
+        "route": "/",
+        "viewport": "1440x900",
+        "deviceScaleFactor": 1,
+        "uiState": "default",
+        "horizontalOverflowPx": 0,
+        "file": "baseline-home-1440x900.png"
+      },
+      {
+        "label": "candidate-baseline",
+        "browser": "chromium 159.0.8154.6",
+        "route": "/services",
+        "viewport": "1440x900",
+        "deviceScaleFactor": 1,
+        "uiState": "default",
+        "horizontalOverflowPx": 0,
+        "file": "baseline-services-1440x900.png"
+      },
+      {
+        "label": "candidate-baseline",
+        "browser": "chromium 159.0.8154.6",
+        "route": "/services/ai-workflow-automation",
+        "viewport": "1440x900",
+        "deviceScaleFactor": 1,
+        "uiState": "default",
+        "horizontalOverflowPx": 0,
+        "file": "baseline-service-ai-detail-1440x900.png"
+      },
+      {
+        "label": "candidate-baseline",
+        "browser": "chromium 159.0.8154.6",
+        "route": "/how-we-work",
+        "viewport": "1440x900",
+        "deviceScaleFactor": 1,
+        "uiState": "default",
+        "horizontalOverflowPx": 0,
+        "file": "baseline-how-we-work-1440x900.png"
+      },
+      {
+        "label": "candidate-baseline",
+        "browser": "chromium 159.0.8154.6",
+        "route": "/about",
+        "viewport": "1440x900",
+        "deviceScaleFactor": 1,
+        "uiState": "default",
+        "horizontalOverflowPx": 0,
+        "file": "baseline-about-1440x900.png"
+      },
+      {
+        "label": "candidate-baseline",
+        "browser": "chromium 159.0.8154.6",
+        "route": "/contact",
+        "viewport": "1440x900",
+        "deviceScaleFactor": 1,
+        "uiState": "default",
+        "horizontalOverflowPx": 0,
+        "file": "baseline-contact-1440x900.png"
+      },
+      {
+        "label": "candidate-baseline",
+        "browser": "chromium 159.0.8154.6",
+        "route": "/",
+        "viewport": "768x1024",
+        "deviceScaleFactor": 2,
+        "uiState": "default",
+        "horizontalOverflowPx": 0,
+        "file": "baseline-home-768x1024.png"
+      },
+      {
+        "label": "candidate-baseline",
+        "browser": "chromium 159.0.8154.6",
+        "route": "/services",
+        "viewport": "768x1024",
+        "deviceScaleFactor": 2,
+        "uiState": "default",
+        "horizontalOverflowPx": 0,
+        "file": "baseline-services-768x1024.png"
+      },
+      {
+        "label": "candidate-baseline",
+        "browser": "chromium 159.0.8154.6",
+        "route": "/services/ai-workflow-automation",
+        "viewport": "768x1024",
+        "deviceScaleFactor": 2,
+        "uiState": "default",
+        "horizontalOverflowPx": 0,
+        "file": "baseline-service-ai-detail-768x1024.png"
+      },
+      {
+        "label": "candidate-baseline",
+        "browser": "chromium 159.0.8154.6",
+        "route": "/how-we-work",
+        "viewport": "768x1024",
+        "deviceScaleFactor": 2,
+        "uiState": "default",
+        "horizontalOverflowPx": 0,
+        "file": "baseline-how-we-work-768x1024.png"
+      },
+      {
+        "label": "candidate-baseline",
+        "browser": "chromium 159.0.8154.6",
+        "route": "/about",
+        "viewport": "768x1024",
+        "deviceScaleFactor": 2,
+        "uiState": "default",
+        "horizontalOverflowPx": 0,
+        "file": "baseline-about-768x1024.png"
+      },
+      {
+        "label": "candidate-baseline",
+        "browser": "chromium 159.0.8154.6",
+        "route": "/contact",
+        "viewport": "768x1024",
+        "deviceScaleFactor": 2,
+        "uiState": "default",
+        "horizontalOverflowPx": 0,
+        "file": "baseline-contact-768x1024.png"
+      },
+      {
+        "label": "candidate-baseline",
+        "browser": "chromium 159.0.8154.6",
+        "route": "/",
+        "viewport": "390x844",
+        "deviceScaleFactor": 2,
+        "uiState": "default",
+        "horizontalOverflowPx": 0,
+        "file": "baseline-home-390x844.png"
+      },
+      {
+        "label": "candidate-baseline",
+        "browser": "chromium 159.0.8154.6",
+        "route": "/services",
+        "viewport": "390x844",
+        "deviceScaleFactor": 2,
+        "uiState": "default",
+        "horizontalOverflowPx": 0,
+        "file": "baseline-services-390x844.png"
+      },
+      {
+        "label": "candidate-baseline",
+        "browser": "chromium 159.0.8154.6",
+        "route": "/services/ai-workflow-automation",
+        "viewport": "390x844",
+        "deviceScaleFactor": 2,
+        "uiState": "default",
+        "horizontalOverflowPx": 0,
+        "file": "baseline-service-ai-detail-390x844.png"
+      },
+      {
+        "label": "candidate-baseline",
+        "browser": "chromium 159.0.8154.6",
+        "route": "/how-we-work",
+        "viewport": "390x844",
+        "deviceScaleFactor": 2,
+        "uiState": "default",
+        "horizontalOverflowPx": 0,
+        "file": "baseline-how-we-work-390x844.png"
+      },
+      {
+        "label": "candidate-baseline",
+        "browser": "chromium 159.0.8154.6",
+        "route": "/about",
+        "viewport": "390x844",
+        "deviceScaleFactor": 2,
+        "uiState": "default",
+        "horizontalOverflowPx": 0,
+        "file": "baseline-about-390x844.png"
+      },
+      {
+        "label": "candidate-baseline",
+        "browser": "chromium 159.0.8154.6",
+        "route": "/contact",
+        "viewport": "390x844",
+        "deviceScaleFactor": 2,
+        "uiState": "default",
+        "horizontalOverflowPx": 0,
+        "file": "baseline-contact-390x844.png"
+      },
+      {
+        "label": "candidate-baseline",
+        "browser": "chromium 159.0.8154.6",
+        "route": "/",
+        "viewport": "320x844",
+        "deviceScaleFactor": 2,
+        "uiState": "320px-floor",
+        "horizontalOverflowPx": 0,
+        "file": "baseline-home-320x844.png"
+      },
+      {
+        "label": "candidate-baseline",
+        "browser": "chromium 159.0.8154.6",
+        "route": "/contact",
+        "viewport": "320x844",
+        "deviceScaleFactor": 2,
+        "uiState": "320px-floor",
+        "horizontalOverflowPx": 0,
+        "file": "baseline-contact-320x844.png"
+      },
+      {
+        "label": "candidate-baseline",
+        "browser": "chromium 159.0.8154.6",
+        "route": "/",
+        "viewport": "1440x900",
+        "deviceScaleFactor": 1,
+        "uiState": "prefers-reduced-motion: reduce",
+        "horizontalOverflowPx": 0,
+        "file": "baseline-home-1440x900-reduced-motion.png"
+      },
+      {
+        "label": "candidate-baseline",
+        "browser": "chromium 159.0.8154.6",
+        "route": "/contact",
+        "viewport": "390x844",
+        "deviceScaleFactor": 2,
+        "uiState": "validation-error-first-invalid-focus",
+        "focusMetrics": {
+          "activeId": "",
+          "headerBottom": 117,
+          "activeTop": 465.3,
+          "clearOfHeader": true
+        },
+        "file": "baseline-contact-validation-focus-390x844.png"
+      }
+    ]
+  }
+}
