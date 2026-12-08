@@ -9,10 +9,10 @@
  *   # Dry-run (verifies paths, manifest, Playwright resolution & planned outputs without launching a browser):
  *   node /Users/mhl/Documents/Personal/SafeDev/phase-09b-host-qa/run-host-qa.mjs --dry-run
  *
- *   # Execute full host QA against an already-running http://localhost:3103 server:
+ *   # Execute full host QA against an already-running http://localhost:7000 server:
  *   node /Users/mhl/Documents/Personal/SafeDev/phase-09b-host-qa/run-host-qa.mjs
  *
- *   # Or let this runner start and cleanly stop ONLY its own Next.js server on port 3103:
+ *   # Or let this runner start and cleanly stop ONLY its own Next.js server on port 7000:
  *   node /Users/mhl/Documents/Personal/SafeDev/phase-09b-host-qa/run-host-qa.mjs --start-server
  */
 
@@ -30,7 +30,7 @@ const DEFAULT_MANIFEST =
   "/Users/mhl/Documents/Personal/SafeDev/09A_candidate_manifest.sha256";
 const EXPECTED_MANIFEST_SHA256 =
   "da34b84aa429679d07395334a18994b0a8aebe7b7bdd41229cfe1f732a8ffc4d";
-const DEFAULT_BASE_URL = "http://localhost:3103";
+const DEFAULT_BASE_URL = "http://localhost:7000";
 
 const SERVICES_ANCHORS = [
   "custom-software-development",
@@ -290,7 +290,7 @@ async function runDrawerAcceptance(browser, baseUrl, screenshotDir, reducedMotio
     await drawer.waitFor({ state: "hidden", timeout: 5000 });
     const afterEscape = await page.evaluate(() => {
       const trig = document.querySelector(".sd-menu-trigger");
-      window.scrollTo(0, 200);
+      window.scrollTo({ top: 200, behavior: "instant" });
       return {
         focusedTrigger: document.activeElement === trig,
         triggerVisible: trig ? trig.offsetParent !== null : false,
@@ -315,7 +315,7 @@ async function runDrawerAcceptance(browser, baseUrl, screenshotDir, reducedMotio
     await drawer.locator('a[href="/services"]').click();
     await page.waitForURL(/\/services$/, { timeout: 5000 });
     const afterNav = await page.evaluate(() => {
-      window.scrollTo(0, 180);
+      window.scrollTo({ top: 180, behavior: "instant" });
       return {
         pathname: window.location.pathname,
         drawerPresent: Boolean(document.querySelector("#mobile-nav-drawer")),
@@ -353,7 +353,7 @@ async function runDrawerAcceptance(browser, baseUrl, screenshotDir, reducedMotio
 
     const afterResize = await page.evaluate(() => {
       const trig = document.querySelector(".sd-menu-trigger");
-      window.scrollTo(0, 160);
+      window.scrollTo({ top: 160, behavior: "instant" });
       return {
         drawerPresent: Boolean(document.querySelector("#mobile-nav-drawer")),
         focusedHiddenTrigger:
@@ -668,7 +668,7 @@ async function main() {
       }
       ownedServer = spawn(
         "npm",
-        ["run", "start", "--", "-H", "localhost", "-p", "3103"],
+        ["run", "start", "--", "-H", "localhost", "-p", "7000"],
         {
           cwd: opts.scaffold,
           stdio: ["ignore", "pipe", "pipe"],
@@ -683,7 +683,7 @@ async function main() {
       const ready = await waitForServer(opts.baseUrl, 3_000);
       if (!ready) {
         throw new Error(
-          `No server responding at ${opts.baseUrl}. Start with 'npm run start -- -H localhost -p 3103' or pass --start-server.`,
+          `No server responding at ${opts.baseUrl}. Start with 'npm run start -- -H localhost -p 7000' or pass --start-server.`,
         );
       }
     }

@@ -1,0 +1,32 @@
+=== DATE & HOST OS ===
+Sun Dec  6 13:21:12 +06 2026
+ProductName:		macOS
+ProductVersion:		26.6.2
+BuildVersion:		25G83
+arm64
+NODE=v25.8.2
+NPM=11.11.1
+PLAYWRIGHT=Version 1.65.2
+BUILD_ID=m6VzvepmK8OwAMySGwsGJ
+PORT_7000=0
+
+=== INSTALLED DESKTOP BROWSERS (CHECK ONLY, NO LAUNCH) ===
+NOT_INSTALLED: /Applications/Google Chrome.app
+NOT_INSTALLED: /Applications/Safari.app
+NOT_INSTALLED: /Applications/Firefox.app
+NOT_INSTALLED: /Applications/Microsoft Edge.app
+NOT_INSTALLED: /Applications/Arc.app
+
+=== PLAYWRIGHT BROWSER CACHE ===
+total 0
+drwxr-xr-x@ 6 mhl  staff  192 Dec  2 17:42 .
+drwxr-xr-x@ 5 mhl  staff  160 Dec  3 17:42 ..
+drwxr-xr-x@ 3 mhl  staff   96 Dec  2 17:41 .links
+drwxr-xr-x@ 5 mhl  staff  160 Dec  2 17:42 chromium-1255
+drwxr-xr-x@ 5 mhl  staff  160 Dec  2 17:42 chromium_headless_shell-1255
+drwxr-xr-x@ 6 mhl  staff  192 Dec  2 17:42 ffmpeg-1013
+
+=== PHYSICAL DEVICE & WINDOWS/NVDA AVAILABILITY ===
+ADB=/opt/homebrew/bin/adb
+WINDOWS_NVDA_ENV=UNAVAILABLE (macOS host only)
+VOICEOVER_INTERACTIVE_GUI=UNAVAILABLE_IN_HEADLESS_SANDBOX

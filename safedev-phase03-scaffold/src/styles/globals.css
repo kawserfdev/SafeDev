@@ -74,7 +74,6 @@ a {
 
 .sd-main {
   flex: 1 0 auto;
-  scroll-margin-top: var(--sd-anchor-offset);
 }
 
 .sd-main:focus {
@@ -624,7 +623,6 @@ a {
 }
 
 .sd-service-anchor-section {
-  scroll-margin-top: var(--sd-anchor-offset);
   padding: 40px 0;
   border-bottom: 1px solid var(--sd-border-subtle);
   display: grid;
@@ -765,7 +763,7 @@ a {
   background: var(--sd-bg-elevated);
   border: 1px solid var(--sd-border-control);
   border-radius: 0;
-  scroll-margin-top: calc(var(--sd-anchor-offset) + 24px);
+  scroll-margin-top: 24px;
   scroll-margin-bottom: 96px;
 }
 
@@ -894,13 +892,13 @@ a {
   padding: 0;
   display: flex;
   flex-direction: column;
-  gap: 4px;
+  gap: 0;
 }
 
 .sd-footer-list a {
   display: inline-flex;
   align-items: center;
-  min-height: 36px;
+  min-height: var(--sd-touch-min);
   color: rgba(255, 255, 255, 0.84);
   text-decoration: none;
   font-size: 0.9375rem;

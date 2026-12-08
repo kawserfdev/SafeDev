@@ -1,0 +1,58 @@
+
+> safedev-phase03-scaffold@0.1.0 test:e2e
+> playwright test
+
+
+Running 6 tests using 1 worker
+
+TAP version 13
+# Subtest: 1. Local preview mode validates cleanly with zero outbound calls and never returns reserved live confirmation copy
+ok 1 - 1. Local preview mode validates cleanly with zero outbound calls and never returns reserved live confirmation copy
+  ---
+  duration_ms: 4.693792
+  type: 'test'
+  ...
+# Subtest: 2. Optional company, invalid/draft service context, and client override rejection
+ok 2 - 2. Optional company, invalid/draft service context, and client override rejection
+  ---
+  duration_ms: 1.311625
+  type: 'test'
+  ...
+# Subtest: 3. Repeated and concurrent identical retries produce a single logical acceptance
+ok 3 - 3. Repeated and concurrent identical retries produce a single logical acceptance
+  ---
+  duration_ms: 0.31675
+  type: 'test'
+  ...
+# Subtest: 4. Reusing an idempotency key with a different payload is rejected with 409 Conflict
+ok 4 - 4. Reusing an idempotency key with a different payload is rejected with 409 Conflict
+  ---
+  duration_ms: 0.106792
+  type: 'test'
+  ...
+# Subtest: 5. Transient storage failure returns retryable 503 and subsequent same-key retry succeeds cleanly
+ok 5 - 5. Transient storage failure returns retryable 503 and subsequent same-key retry succeeds cleanly
+  ---
+  duration_ms: 0.294792
+  type: 'test'
+  ...
+# Subtest: 6. Notification failure after durable acceptance keeps the inquiry and retries notification without duplicates
+ok 6 - 6. Notification failure after durable acceptance keeps the inquiry and retries notification without duplicates
+  ---
+  duration_ms: 0.116375
+  type: 'test'
+  ...
+# Subtest: 7. Disabled server mode rejects intake cleanly
+ok 7 - 7. Disabled server mode rejects intake cleanly
+  ---
+  duration_ms: 0.045042
+  type: 'test'
+  ...
+  ✓  1 [chromium] › tests/scaffold.spec.ts:32:1 › 1. Core routes including /how-we-work load, reload, back/forward, and Home -> Service -> Contact journey (1.7s)
+  ✓  2 [chromium] › tests/scaffold.spec.ts:74:1 › 2. Actual HTTP 404 on unknown paths, unknown slugs, draft slug, inactive routes, and /not-found (222ms)
+  ✓  3 [chromium] › tests/scaffold.spec.ts:93:1 › 3. Contact real POST /api/inquiry validation, focus, retry after simulated network fault, and context clearing (572ms)
+  ✓  4 [chromium] › tests/scaffold.spec.ts:145:1 › 4. Skip link, header scroll compression, native FAQ, and reduced motion (439ms)
+  ✓  5 [chromium] › tests/scaffold.spec.ts:177:1 › 5. Breakpoints (1101/1100, 768, 390, 320), mobile Contact layout, drawer focus trap & zero overflow (390ms)
+  ✓  6 [chromium] › tests/scaffold.spec.ts:215:1 › 6. Homepage, Services 6 anchors, How We Work 5 steps, and About verbatim headings (152ms)
+
+  6 passed (4.3s)

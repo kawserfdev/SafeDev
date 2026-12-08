@@ -5,25 +5,35 @@ node_modules/
 
 # Next.js & build outputs
 .next/
-out/
-build/
-dist/
+/out/
+/build/
+/dist/
+safedev-phase03-scaffold/out/
+safedev-phase03-scaffold/build/
+safedev-phase03-scaffold/dist/
 next-env.d.ts
 
 # TypeScript
 *.tsbuildinfo
 
-# Testing & Playwright
-coverage/
-.nyc_output/
-test-results/
-playwright-report/
-blob-report/
+# Testing & Playwright (anchored so docs/qa/**/test-results/ is preserved)
+/coverage/
+/.nyc_output/
+/test-results/
+/playwright-report/
+/blob-report/
+safedev-phase03-scaffold/coverage/
+safedev-phase03-scaffold/.nyc_output/
+safedev-phase03-scaffold/test-results/
+safedev-phase03-scaffold/playwright-report/
+safedev-phase03-scaffold/blob-report/
 playwright/.cache/
 
-# Environment variables
+# Environment variables & secrets
 .env*
 !.env.example
+*.pem
+*.key
 
 # Debug & logs
 npm-debug.log*

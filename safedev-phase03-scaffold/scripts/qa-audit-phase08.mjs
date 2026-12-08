@@ -3,7 +3,7 @@ import fs from "node:fs";
 import path from "node:path";
 import zlib from "node:zlib";
 
-const BASE = "http://localhost:3103";
+const BASE = "http://localhost:7000";
 const ROOT = process.cwd();
 const ROUTES = [
   "/",
@@ -61,7 +61,7 @@ async function waitForServer(timeoutMs = 30000) {
 
 const server = spawn(
   "npm",
-  ["run", "start", "--", "-H", "localhost", "-p", "3103"],
+  ["run", "start", "--", "-H", "localhost", "-p", "7000"],
   {
     stdio: ["ignore", "pipe", "pipe"],
     env: { ...process.env, PATH: `/opt/homebrew/bin:${process.env.PATH || ""}` },

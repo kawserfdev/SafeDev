@@ -1,0 +1,2 @@
+-rw-r--r--@ 1 mhl  staff  4423 Dec  2 17:59 public/images/hero-architecture-still.svg
+-rw-r--r--@ 1 mhl  staff   814 Dec  2 17:59 src/components/home/HeroArchitectureVisual.tsx

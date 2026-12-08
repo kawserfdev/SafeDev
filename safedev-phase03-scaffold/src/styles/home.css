@@ -108,7 +108,6 @@
   color: var(--sd-brand-black);
   padding: clamp(64px, 8vw, 120px) 0;
   border-bottom: 1px solid rgba(30, 30, 30, 0.16);
-  scroll-margin-top: var(--sd-anchor-offset);
 }
 
 .sd-home-band-light :focus-visible {
@@ -155,7 +154,6 @@
   color: var(--sd-brand-white);
   padding: clamp(64px, 8vw, 120px) 0;
   border-bottom: 1px solid rgba(255, 255, 255, 0.18);
-  scroll-margin-top: var(--sd-anchor-offset);
 }
 
 .sd-home-section-head {

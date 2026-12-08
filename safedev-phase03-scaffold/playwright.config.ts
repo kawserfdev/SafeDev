@@ -7,7 +7,7 @@ export default defineConfig({
   workers: 1,
   reporter: "list",
   use: {
-    baseURL: "http://localhost:3103",
+    baseURL: "http://localhost:7000",
     trace: "off",
   },
   projects: [
@@ -17,8 +17,8 @@ export default defineConfig({
     },
   ],
   webServer: {
-    command: "npm run start -- -H localhost -p 3103",
-    url: "http://localhost:3103",
+    command: "npm run start -- -H localhost -p 7000",
+    url: "http://localhost:7000",
     reuseExistingServer: false,
     timeout: 60000,
   },

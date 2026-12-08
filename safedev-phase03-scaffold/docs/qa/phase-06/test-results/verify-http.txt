@@ -1,0 +1,34 @@
+OK: Production server started at http://localhost:3103
+PASS [HTTP 200] /
+PASS [HTTP 200] /services
+PASS [HTTP 200] /services/custom-software-development
+PASS [HTTP 200] /services/web-mobile-applications
+PASS [HTTP 200] /services/saas-products
+PASS [HTTP 200] /services/ai-workflow-automation
+PASS [HTTP 200] /services/cloud-architecture
+PASS [HTTP 200] /services/api-integration
+PASS [HTTP 200] /how-we-work
+PASS [HTTP 200] /about
+PASS [HTTP 200] /contact
+PASS [HTTP 200] /privacy
+PASS [HTTP 200] /verify-states
+PASS [HTTP 404] /unknown-phase06-route
+PASS [HTTP 404] /services/nonexistent-capability
+PASS [HTTP 404] /services/draft-internal-capability
+PASS [HTTP 404] /not-found
+PASS [INACTIVE 404] /work
+PASS [INACTIVE 404] /insights
+PASS [INACTIVE 404] /pricing
+PASS [INACTIVE 404] /book
+PASS [REGRESSION] Home, Services, How We Work, About, Privacy verified
+PASS [CONTACT-HTML] Real POST form, no fault toggle, no live receipt leak
+PASS [API-VALID] Valid JSON POST validated cleanly in local preview mode
+PASS [API-SLUG] Invalid & draft service slugs normalized cleanly to general inquiry
+PASS [API-VALIDATION] Missing, invalid, and oversized fields rejected with 400
+PASS [API-SIZE] Oversized body (>16KB) rejected with 413
+PASS [API-OVERRIDE] Client override of mode/recipient rejected with 400
+PASS [API-SECURITY] Method 405, Content-Type 415, and Cross-Origin 403 enforced
+PASS [NO-JS-POST] Native form POST redirects 303 to /contact with zero PII in URL
+PASS [PHASE-07-MEDIA-NAV] Hero fetchPriority, no-script nav fallback, and static assets (200) verified
+
+ALL PHASE 07 PRODUCTION HTTP, SSR & INQUIRY API CHECKS PASSED (35/35).

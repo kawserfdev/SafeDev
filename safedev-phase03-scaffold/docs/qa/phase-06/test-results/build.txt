@@ -1,0 +1,40 @@
+
+> safedev-phase03-scaffold@0.1.0 build
+> next build
+
+▲ Next.js 16.4.6 (Turbopack)
+✓ Running next.config.ts took 60ms
+
+  Creating an optimized production build ...
+✓ Compiled successfully in 236ms
+  Running TypeScript ...
+  Finished TypeScript in 609ms ...
+  Collecting page data using 9 workers ...
+  Generating static pages using 9 workers (0/15) ...
+  Generating static pages using 9 workers (3/15) 
+  Generating static pages using 9 workers (7/15) 
+  Generating static pages using 9 workers (11/15) 
+✓ Generating static pages using 9 workers (15/15) in 145ms
+  Finalizing page optimization ...
+
+Route (app)
+┌ ○ /
+├ ○ /_not-found
+├ ○ /about
+├ ƒ /api/inquiry
+├ ƒ /contact
+├ ○ /how-we-work
+├ ○ /privacy
+├ ○ /services
+├   /services/[slug]
+│ ├ ● /services/custom-software-development
+│ ├ ● /services/web-mobile-applications
+│ ├ ● /services/saas-products
+│ └ ● [+3 more paths]
+└ ○ /verify-states
+
+
+○  (Static)   prerendered as static content
+●  (SSG)      prerendered as static HTML (uses generateStaticParams)
+ƒ  (Dynamic)  server-rendered on demand
+

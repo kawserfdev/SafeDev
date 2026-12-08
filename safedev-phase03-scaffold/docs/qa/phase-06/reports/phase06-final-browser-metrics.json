@@ -1,0 +1,176 @@
+{
+  "executedAt": "2026-12-06T06:53:19.799Z",
+  "browser": "chromium 159.0.8154.6",
+  "baseUrl": "http://localhost:7000",
+  "maxOverflowPx": 0,
+  "anchorMeasurements": [
+    {
+      "viewport": "desktop-1440x900",
+      "anchor": "custom-software-development",
+      "headerBottom": 65,
+      "targetTop": 91.6,
+      "headingTop": 162,
+      "visibleGap": 97,
+      "scrollY": 376
+    },
+    {
+      "viewport": "desktop-1440x900",
+      "anchor": "web-application-development",
+      "headerBottom": 65,
+      "targetTop": 92.4,
+      "headingTop": 162.8,
+      "visibleGap": 97.8,
+      "scrollY": 673
+    },
+    {
+      "viewport": "desktop-1440x900",
+      "anchor": "mobile-app-development",
+      "headerBottom": 65,
+      "targetTop": 91.7,
+      "headingTop": 162.1,
+      "visibleGap": 97.1,
+      "scrollY": 940
+    },
+    {
+      "viewport": "desktop-1440x900",
+      "anchor": "ai-automation-solutions",
+      "headerBottom": 65,
+      "targetTop": 92.1,
+      "headingTop": 162.5,
+      "visibleGap": 97.5,
+      "scrollY": 1206
+    },
+    {
+      "viewport": "desktop-1440x900",
+      "anchor": "saas-digital-product-development",
+      "headerBottom": 65,
+      "targetTop": 91.8,
+      "headingTop": 162.2,
+      "visibleGap": 97.2,
+      "scrollY": 1504
+    },
+    {
+      "viewport": "desktop-1440x900",
+      "anchor": "api-integration-cloud-solutions",
+      "headerBottom": 65,
+      "targetTop": 91.5,
+      "headingTop": 161.9,
+      "visibleGap": 96.9,
+      "scrollY": 1802
+    },
+    {
+      "viewport": "mobile-390x844",
+      "anchor": "custom-software-development",
+      "headerBottom": 117,
+      "targetTop": 129.6,
+      "headingTop": 192,
+      "visibleGap": 75,
+      "scrollY": 337
+    },
+    {
+      "viewport": "mobile-390x844",
+      "anchor": "web-application-development",
+      "headerBottom": 117,
+      "targetTop": 129.7,
+      "headingTop": 192,
+      "visibleGap": 75,
+      "scrollY": 885
+    },
+    {
+      "viewport": "mobile-390x844",
+      "anchor": "mobile-app-development",
+      "headerBottom": 117,
+      "targetTop": 130.4,
+      "headingTop": 192.8,
+      "visibleGap": 75.8,
+      "scrollY": 1366
+    },
+    {
+      "viewport": "mobile-390x844",
+      "anchor": "ai-automation-solutions",
+      "headerBottom": 117,
+      "targetTop": 130.1,
+      "headingTop": 192.5,
+      "visibleGap": 75.5,
+      "scrollY": 1818
+    },
+    {
+      "viewport": "mobile-390x844",
+      "anchor": "saas-digital-product-development",
+      "headerBottom": 117,
+      "targetTop": 130,
+      "headingTop": 192.3,
+      "visibleGap": 75.3,
+      "scrollY": 2297
+    },
+    {
+      "viewport": "mobile-390x844",
+      "anchor": "api-integration-cloud-solutions",
+      "headerBottom": 117,
+      "targetTop": 130,
+      "headingTop": 192.4,
+      "visibleGap": 75.4,
+      "scrollY": 2833
+    }
+  ],
+  "touchTargetMetrics": {
+    "footerMinHeightPx": 44,
+    "footerAllAtLeast44px": true,
+    "footerLinkHeights": [
+      {
+        "text": "Custom Software Development",
+        "height": 44
+      },
+      {
+        "text": "Web Application Development",
+        "height": 44
+      },
+      {
+        "text": "Mobile App Development",
+        "height": 44
+      },
+      {
+        "text": "AI & Automation Solutions",
+        "height": 44
+      },
+      {
+        "text": "SaaS & Digital Product Development",
+        "height": 44
+      },
+      {
+        "text": "API Integration & Cloud Solutions",
+        "height": 44
+      },
+      {
+        "text": "Home",
+        "height": 44
+      },
+      {
+        "text": "Services",
+        "height": 44
+      },
+      {
+        "text": "How We Work",
+        "height": 44
+      },
+      {
+        "text": "About",
+        "height": 44
+      },
+      {
+        "text": "Contact",
+        "height": 44
+      },
+      {
+        "text": "Privacy Policy",
+        "height": 44
+      },
+      {
+        "text": "LinkedIn",
+        "height": 44
+      }
+    ],
+    "switchGeneralInquiryHeightPx": 44,
+    "switchAtLeast44px": true
+  }
+}

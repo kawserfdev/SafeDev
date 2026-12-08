@@ -1,6 +1,6 @@
 import { spawn } from "node:child_process";
 
-const BASE = "http://localhost:3103";
+const BASE = "http://localhost:7000";
 const PUBLISHED_SLUGS = [
   "custom-software-development",
   "web-mobile-applications",
@@ -58,7 +58,7 @@ async function waitForServer(timeoutMs = 30000) {
 
 const server = spawn(
   "npm",
-  ["run", "start", "--", "-H", "localhost", "-p", "3103"],
+  ["run", "start", "--", "-H", "localhost", "-p", "7000"],
   {
     stdio: ["ignore", "pipe", "pipe"],
     env: { ...process.env, PATH: `/opt/homebrew/bin:${process.env.PATH || ""}` },

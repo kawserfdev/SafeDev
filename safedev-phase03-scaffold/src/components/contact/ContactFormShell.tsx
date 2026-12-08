@@ -255,7 +255,7 @@ export function ContactFormShell({
                 padding: 0,
                 marginTop: 0,
                 cursor: "pointer",
-                minHeight: 36,
+                minHeight: 44,
                 fontSize: "0.8125rem",
               }}
               onClick={() => setServiceSlug(null)}

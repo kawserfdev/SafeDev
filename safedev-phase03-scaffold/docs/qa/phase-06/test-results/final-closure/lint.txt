@@ -1,0 +1,16 @@
+
+> safedev-phase03-scaffold@0.1.0 lint
+> eslint .
+
+
+/Users/mhl/Documents/Personal/SafeDev/safedev-phase03-scaffold/src/app/page.tsx
+  52:13  warning  Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+
+/Users/mhl/Documents/Personal/SafeDev/safedev-phase03-scaffold/src/components/layout/Footer.tsx
+  14:15  warning  Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+
+/Users/mhl/Documents/Personal/SafeDev/safedev-phase03-scaffold/src/components/layout/Header.tsx
+  49:13  warning  Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+
+✖ 3 problems (0 errors, 3 warnings)
+

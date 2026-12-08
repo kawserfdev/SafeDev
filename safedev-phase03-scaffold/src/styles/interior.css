@@ -4,7 +4,6 @@
   background: var(--sd-brand-white);
   color: var(--sd-brand-black);
   border-bottom: 1px solid rgba(30, 30, 30, 0.16);
-  scroll-margin-top: var(--sd-anchor-offset);
 }
 
 .sd-band-dark {
@@ -12,14 +11,12 @@
   background: var(--sd-brand-black);
   color: var(--sd-brand-white);
   border-bottom: 1px solid rgba(255, 255, 255, 0.16);
-  scroll-margin-top: var(--sd-anchor-offset);
 }
 
 .sd-band-gold {
   padding: 64px 0;
   background: var(--sd-brand-gold);
   color: var(--sd-brand-black);
-  scroll-margin-top: var(--sd-anchor-offset);
 }
 
 .sd-band-light :focus-visible,

@@ -1,0 +1,2 @@
+COMMAND   PID USER   FD   TYPE             DEVICE SIZE/OFF NODE NAME
+node    41075  mhl   13u  IPv6 0xa66461f425c87fde      0t0  TCP *:afs3-fileserver (LISTEN)

@@ -1,0 +1,15 @@
+✔ 1. Local preview mode validates cleanly with zero outbound calls and never returns reserved live confirmation copy (1.141583ms)
+✔ 2. Optional company, invalid/draft service context, and client override rejection (0.122208ms)
+✔ 3. Repeated and concurrent identical retries produce a single logical acceptance (0.255292ms)
+✔ 4. Reusing an idempotency key with a different payload is rejected with 409 Conflict (0.097459ms)
+✔ 5. Transient storage failure returns retryable 503 and subsequent same-key retry succeeds cleanly (0.173166ms)
+✔ 6. Notification failure after durable acceptance keeps the inquiry and retries notification without duplicates (0.140084ms)
+✔ 7. Disabled server mode rejects intake cleanly (0.054ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 7
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 68.820584
